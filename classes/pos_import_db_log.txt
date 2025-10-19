@@ -1,0 +1,16 @@
+Could not run query:SELECT DISTINCT(`parent_sku`) FROM products_list WHERE item_status = "1" LIMIT 5 - Error: 09:15:02 PM
+Could not run query:SELECT DISTINCT `color` FROM `products_list` - Error: 11:20:06 AM
+Could not run query:SELECT DISTINCT `size` FROM `products_list` - Error: 11:20:06 AM
+Could not run query:UPDATE products_list SET item_status = "0" WHERE sku = "10673162616"  - Error:Server shutdown in progress 11:20:06 AM
+Could not run query:SELECT DISTINCT(`parent_sku`) FROM products_list WHERE item_status = "1" LIMIT 5 - Error: 11:20:08 AM
+Could not run query:SELECT DISTINCT `color` FROM `products_list` - Error: 11:20:09 AM
+Could not run query:SELECT DISTINCT `size` FROM `products_list` - Error: 11:20:09 AM
+Could not run query:SELECT DISTINCT(`parent_sku`) FROM products_list WHERE item_status = "1" LIMIT 5 - Error: 11:20:10 AM
+Could not run query:SELECT DISTINCT `color` FROM `products_list` - Error: 11:20:15 AM
+Could not run query:SELECT DISTINCT `size` FROM `products_list` - Error: 11:20:15 AM
+Could not run query:SELECT DISTINCT(`parent_sku`) FROM products_list WHERE item_status = "1" LIMIT 5 - Error: 11:20:15 AM
+Could not run query:SELECT DISTINCT(`parent_sku`) FROM products_list WHERE item_status = "1" LIMIT 5 - Error: 11:20:19 AM
+Could not run query:SELECT * FROM `products_list` WHERE item_status = "1" ORDER BY edited DESC LIMIT 100 - Error: 12:59:43 PM
+Could not run query:SELECT DISTINCT(`parent_sku`), `edited` FROM products_list WHERE `item_status` = "1" ORDER BY `edited` DESC LIMIT 5 - Error: 08:00:00 PM
+Could not run query:SELECT DISTINCT `color` FROM `products_list` - Error: 08:00:01 PM
+Could not run query:SELECT DISTINCT `size` FROM `products_list` - Error: 08:00:01 PM

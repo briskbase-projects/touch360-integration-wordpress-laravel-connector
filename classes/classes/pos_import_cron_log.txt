@@ -1,0 +1,2202 @@
+Cron Started 09:53:33 PM
+Duplicate found for 12242111 09:53:34 PM
+Checking for duplicate for 1224281 09:53:34 PM
+Duplicate found for 1224281 09:53:34 PM
+Checking for duplicate for 1224291 09:53:34 PM
+Duplicate found for 1224291 09:53:34 PM
+Checking for duplicate for 122644862 09:53:34 PM
+Duplicate found for 122644862 09:53:34 PM
+Checking for duplicate for 122644962 09:53:34 PM
+Duplicate found for 122644962 09:53:34 PM
+Checking for duplicate for 122644870 09:53:34 PM
+Duplicate found for 122644870 09:53:34 PM
+Checking for duplicate for 122644970 09:53:34 PM
+Duplicate found for 122644970 09:53:34 PM
+Checking for duplicate for 122644867 09:53:34 PM
+Duplicate found for 122644867 09:53:34 PM
+Checking for duplicate for 122644967 09:53:34 PM
+Duplicate found for 122644967 09:53:34 PM
+Checking for duplicate for 122644846 09:53:34 PM
+Duplicate found for 122644846 09:53:34 PM
+Checking for duplicate for 122644946 09:53:34 PM
+Duplicate found for 122644946 09:53:34 PM
+Checking for duplicate for 122644825 09:53:34 PM
+Duplicate found for 122644825 09:53:34 PM
+Checking for duplicate for 122644925 09:53:34 PM
+Products exist, Import starting. 09:53:34 PM
+Duplicate found for 122644925 09:53:34 PM
+Checking for duplicate for 122645025 09:53:34 PM
+Duplicate found for 122645025 09:53:34 PM
+Checking for duplicate for 122645046 09:53:34 PM
+Duplicate found for 122645046 09:53:34 PM
+Checking for duplicate for 122645062 09:53:34 PM
+Duplicate found for 122645062 09:53:34 PM
+Checking for duplicate for 122645067 09:53:34 PM
+Duplicate found for 122645067 09:53:34 PM
+Checking for duplicate for 122645070 09:53:34 PM
+Checking for duplicate for 10494 09:53:34 PM
+Duplicate found for 122645070 09:53:34 PM
+Checking for duplicate for 122654877 09:53:34 PM
+Duplicate found for 122654877 09:53:35 PM
+Checking for duplicate for 122654977 09:53:35 PM
+Duplicate found for 122654977 09:53:35 PM
+Checking for duplicate for 122655077 09:53:35 PM
+Duplicate found for 10494 09:53:35 PM
+Checking for duplicate for 10516674 09:53:35 PM
+Duplicate found for 122655077 09:53:35 PM
+Checking for duplicate for 122654825 09:53:35 PM
+Duplicate found for 10516674 09:53:35 PM
+Checking for duplicate for 105166422 09:53:35 PM
+Duplicate found for 122654825 09:53:35 PM
+Checking for duplicate for 122654925 09:53:35 PM
+Duplicate found for 122654925 09:53:35 PM
+Checking for duplicate for 122655025 09:53:35 PM
+Duplicate found for 105166422 09:53:35 PM
+Checking for duplicate for 105166423 09:53:35 PM
+Duplicate found for 105166423 09:53:35 PM
+Checking for duplicate for 105166424 09:53:35 PM
+Duplicate found for 122655025 09:53:35 PM
+Checking for duplicate for 122664862 09:53:35 PM
+Duplicate found for 122664862 09:53:35 PM
+Checking for duplicate for 122664962 09:53:35 PM
+Duplicate found for 105166424 09:53:35 PM
+Checking for duplicate for 105166425 09:53:35 PM
+Duplicate found for 105166425 09:53:35 PM
+Checking for duplicate for 105166426 09:53:35 PM
+Duplicate found for 122664962 09:53:35 PM
+Checking for duplicate for 122665062 09:53:35 PM
+Duplicate found for 122665062 09:53:35 PM
+Checking for duplicate for 122664846 09:53:35 PM
+Duplicate found for 122664846 09:53:35 PM
+Checking for duplicate for 122664946 09:53:35 PM
+Duplicate found for 105166426 09:53:35 PM
+Checking for duplicate for 105166427 09:53:35 PM
+Duplicate found for 122664946 09:53:35 PM
+Checking for duplicate for 122665046 09:53:35 PM
+Duplicate found for 105166427 09:53:35 PM
+Checking for duplicate for 105166431 09:53:35 PM
+Duplicate found for 122665046 09:53:35 PM
+Checking for duplicate for 122664867 09:53:35 PM
+Duplicate found for 105166431 09:53:35 PM
+Checking for duplicate for 105166433 09:53:35 PM
+Duplicate found for 122664867 09:53:35 PM
+Checking for duplicate for 122664967 09:53:35 PM
+Duplicate found for 105166433 09:53:35 PM
+Checking for duplicate for 105166434 09:53:35 PM
+Duplicate found for 122664967 09:53:35 PM
+Checking for duplicate for 122665067 09:53:35 PM
+Duplicate found for 122665067 09:53:35 PM
+Checking for duplicate for 122674846 09:53:35 PM
+Duplicate found for 105166434 09:53:35 PM
+Checking for duplicate for 105166438 09:53:35 PM
+Duplicate found for 122674846 09:53:35 PM
+Checking for duplicate for 122674946 09:53:35 PM
+Duplicate found for 122674946 09:53:35 PM
+Checking for duplicate for 122675046 09:53:35 PM
+Duplicate found for 105166438 09:53:35 PM
+Checking for duplicate for 105166439 09:53:35 PM
+Duplicate found for 122675046 09:53:35 PM
+Checking for duplicate for 12267482296 09:53:35 PM
+Duplicate found for 105166439 09:53:36 PM
+Checking for duplicate for 105166440 09:53:36 PM
+Duplicate found for 12267482296 09:53:36 PM
+Checking for duplicate for 12267492296 09:53:36 PM
+Duplicate found for 105166440 09:53:36 PM
+Checking for duplicate for 105166442 09:53:36 PM
+Duplicate found for 12267492296 09:53:36 PM
+Checking for duplicate for 12267502296 09:53:36 PM
+Duplicate found for 12267502296 09:53:36 PM
+Checking for duplicate for 122684870 09:53:36 PM
+Duplicate found for 105166442 09:53:36 PM
+Checking for duplicate for 1051666541 09:53:36 PM
+Duplicate found for 122684870 09:53:36 PM
+Checking for duplicate for 122684970 09:53:36 PM
+Duplicate found for 122684970 09:53:36 PM
+Checking for duplicate for 122685070 09:53:36 PM
+Duplicate found for 1051666541 09:53:36 PM
+Checking for duplicate for 1051662489 09:53:36 PM
+Duplicate found for 122685070 09:53:36 PM
+Checking for duplicate for 122684867 09:53:36 PM
+Duplicate found for 1051662489 09:53:36 PM
+Checking for duplicate for 10639422 09:53:36 PM
+Duplicate found for 122684867 09:53:36 PM
+Checking for duplicate for 122684967 09:53:36 PM
+Duplicate found for 122684967 09:53:36 PM
+Checking for duplicate for 122685067 09:53:36 PM
+Duplicate found for 10639422 09:53:36 PM
+Checking for duplicate for 106394243 09:53:36 PM
+Duplicate found for 122685067 09:53:36 PM
+Checking for duplicate for 122684846 09:53:36 PM
+Duplicate found for 122684846 09:53:36 PM
+Checking for duplicate for 122684946 09:53:36 PM
+Duplicate found for 106394243 09:53:36 PM
+Checking for duplicate for 106394244 09:53:36 PM
+Duplicate found for 122684946 09:53:36 PM
+Checking for duplicate for 122685046 09:53:36 PM
+Duplicate found for 106394244 09:53:36 PM
+Checking for duplicate for 106394245 09:53:36 PM
+Duplicate found for 106394245 09:53:36 PM
+Checking for duplicate for 106394246 09:53:36 PM
+Duplicate found for 122685046 09:53:36 PM
+Checking for duplicate for 12270463268 09:53:36 PM
+Duplicate found for 12270463268 09:53:36 PM
+Checking for duplicate for 12270473268 09:53:36 PM
+Duplicate found for 106394246 09:53:36 PM
+Checking for duplicate for 106391012 09:53:36 PM
+Duplicate found for 12270473268 09:53:36 PM
+Checking for duplicate for 12270483268 09:53:36 PM
+Duplicate found for 106391012 09:53:36 PM
+Checking for duplicate for 1063910143 09:53:36 PM
+Duplicate found for 12270483268 09:53:36 PM
+Checking for duplicate for 12270493268 09:53:36 PM
+Duplicate found for 12270493268 09:53:36 PM
+Checking for duplicate for 12270503268 09:53:36 PM
+Duplicate found for 1063910143 09:53:36 PM
+Checking for duplicate for 1063910144 09:53:36 PM
+Duplicate found for 12270503268 09:53:36 PM
+Checking for duplicate for 12270463269 09:53:36 PM
+Duplicate found for 12270463269 09:53:36 PM
+Checking for duplicate for 12270473269 09:53:36 PM
+Duplicate found for 1063910144 09:53:37 PM
+Checking for duplicate for 1063910145 09:53:37 PM
+Duplicate found for 12270473269 09:53:37 PM
+Checking for duplicate for 12270483269 09:53:37 PM
+Duplicate found for 1063910145 09:53:37 PM
+Checking for duplicate for 1063910146 09:53:37 PM
+Duplicate found for 12270483269 09:53:37 PM
+Checking for duplicate for 12270493269 09:53:37 PM
+Duplicate found for 1063910146 09:53:37 PM
+Checking for duplicate for 1063910163 09:53:37 PM
+Duplicate found for 12270493269 09:53:37 PM
+Checking for duplicate for 12270503269 09:53:37 PM
+Duplicate found for 1063910163 09:53:37 PM
+Checking for duplicate for 106394263 09:53:37 PM
+Duplicate found for 12270503269 09:53:37 PM
+Checking for duplicate for 12278 09:53:37 PM
+Duplicate found for 12278 09:53:37 PM
+Checking for duplicate for 122790339 09:53:37 PM
+Duplicate found for 106394263 09:53:37 PM
+Checking for duplicate for 10672162695 09:53:37 PM
+Duplicate found for 122790339 09:53:37 PM
+Checking for duplicate for 1227916139 09:53:37 PM
+Duplicate found for 1227916139 09:53:37 PM
+Checking for duplicate for 12279225539 09:53:37 PM
+Duplicate found for 12279225539 09:53:37 PM
+Checking for duplicate for 12280101177 09:53:37 PM
+Product sale_start_date updated for DB ID:29 09:53:37 PM
+Successful update of Sale start date - SKU:10672162695 09:53:37 PM
+Product sale_end_date updated for DB ID:29 09:53:37 PM
+Successful update of Sale end date - SKU:10672162695 09:53:37 PM
+Duplicate found for 10672162695 09:53:37 PM
+Checking for duplicate for 10672162696 09:53:37 PM
+Duplicate found for 12280101177 09:53:37 PM
+Checking for duplicate for 12280112177 09:53:37 PM
+Duplicate found for 12280112177 09:53:37 PM
+Checking for duplicate for 12280272177 09:53:37 PM
+Product sale_start_date updated for DB ID:30 09:53:37 PM
+Successful update of Sale start date - SKU:10672162696 09:53:37 PM
+Product sale_end_date updated for DB ID:30 09:53:37 PM
+Successful update of Sale end date - SKU:10672162696 09:53:37 PM
+Duplicate found for 10672162696 09:53:37 PM
+Checking for duplicate for 10672162697 09:53:37 PM
+Duplicate found for 12280272177 09:53:37 PM
+Checking for duplicate for 122803256177 09:53:37 PM
+Duplicate found for 122803256177 09:53:37 PM
+Checking for duplicate for 1228010146 09:53:37 PM
+Duplicate found for 1228010146 09:53:37 PM
+Checking for duplicate for 1228011246 09:53:37 PM
+Product sale_start_date updated for DB ID:31 09:53:37 PM
+Successful update of Sale start date - SKU:10672162697 09:53:37 PM
+Duplicate found for 1228011246 09:53:37 PM
+Checking for duplicate for 1228027246 09:53:37 PM
+Product sale_end_date updated for DB ID:31 09:53:37 PM
+Successful update of Sale end date - SKU:10672162697 09:53:37 PM
+Duplicate found for 10672162697 09:53:37 PM
+Checking for duplicate for 10672162698 09:53:37 PM
+Duplicate found for 1228027246 09:53:37 PM
+Checking for duplicate for 12280325646 09:53:37 PM
+Duplicate found for 12280325646 09:53:37 PM
+Product sale_start_date updated for DB ID:32 09:53:37 PM
+Checking for duplicate for 1228010141 09:53:37 PM
+Successful update of Sale start date - SKU:10672162698 09:53:37 PM
+Product sale_end_date updated for DB ID:32 09:53:37 PM
+Successful update of Sale end date - SKU:10672162698 09:53:37 PM
+Duplicate found for 10672162698 09:53:37 PM
+Checking for duplicate for 10672162699 09:53:37 PM
+Duplicate found for 1228010141 09:53:37 PM
+Checking for duplicate for 1228011241 09:53:37 PM
+Duplicate found for 1228011241 09:53:37 PM
+Checking for duplicate for 1228027241 09:53:37 PM
+Product sale_start_date updated for DB ID:33 09:53:37 PM
+Successful update of Sale start date - SKU:10672162699 09:53:37 PM
+Duplicate found for 1228027241 09:53:37 PM
+Checking for duplicate for 12280325641 09:53:37 PM
+Product sale_end_date updated for DB ID:33 09:53:37 PM
+Successful update of Sale end date - SKU:10672162699 09:53:37 PM
+Duplicate found for 10672162699 09:53:37 PM
+Checking for duplicate for 10672162700 09:53:37 PM
+Duplicate found for 12280325641 09:53:38 PM
+Checking for duplicate for 122801012 09:53:38 PM
+Duplicate found for 122801012 09:53:38 PM
+Checking for duplicate for 122801122 09:53:38 PM
+Product sale_start_date updated for DB ID:34 09:53:38 PM
+Successful update of Sale start date - SKU:10672162700 09:53:38 PM
+Duplicate found for 122801122 09:53:38 PM
+Checking for duplicate for 122802722 09:53:38 PM
+Product sale_end_date updated for DB ID:34 09:53:38 PM
+Successful update of Sale end date - SKU:10672162700 09:53:38 PM
+Duplicate found for 10672162700 09:53:38 PM
+Checking for duplicate for 10672162701 09:53:38 PM
+Duplicate found for 122802722 09:53:38 PM
+Checking for duplicate for 1228032562 09:53:38 PM
+Duplicate found for 1228032562 09:53:38 PM
+Product sale_start_date updated for DB ID:35 09:53:38 PM
+Checking for duplicate for 1228042177 09:53:38 PM
+Successful update of Sale start date - SKU:10672162701 09:53:38 PM
+Duplicate found for 1228042177 09:53:38 PM
+Product sale_end_date updated for DB ID:35 09:53:38 PM
+Checking for duplicate for 12280422 09:53:38 PM
+Successful update of Sale end date - SKU:10672162701 09:53:38 PM
+Duplicate found for 10672162701 09:53:38 PM
+Checking for duplicate for 10672162702 09:53:38 PM
+Duplicate found for 12280422 09:53:38 PM
+Product sale_start_date updated for DB ID:36 09:53:38 PM
+Checking for duplicate for 122804241 09:53:38 PM
+Successful update of Sale start date - SKU:10672162702 09:53:38 PM
+Product sale_end_date updated for DB ID:36 09:53:38 PM
+Successful update of Sale end date - SKU:10672162702 09:53:38 PM
+Duplicate found for 10672162702 09:53:38 PM
+Checking for duplicate for 10672162703 09:53:38 PM
+Duplicate found for 122804241 09:53:38 PM
+Checking for duplicate for 122804246 09:53:38 PM
+Duplicate found for 122804246 09:53:38 PM
+Product sale_start_date updated for DB ID:37 09:53:38 PM
+Checking for duplicate for 1228110141 09:53:38 PM
+Successful update of Sale start date - SKU:10672162703 09:53:38 PM
+Product sale_end_date updated for DB ID:37 09:53:38 PM
+Successful update of Sale end date - SKU:10672162703 09:53:40 PM
+Duplicate found for 10672162703 09:53:40 PM
+Checking for duplicate for 10672162704 09:53:40 PM
+Duplicate found for 1228110141 09:53:40 PM
+Checking for duplicate for 1228111241 09:53:40 PM
+Duplicate found for 1228111241 09:53:40 PM
+Checking for duplicate for 1228118741 09:53:40 PM
+Product sale_start_date updated for DB ID:38 09:53:40 PM
+Successful update of Sale start date - SKU:10672162704 09:53:40 PM
+Product sale_end_date updated for DB ID:38 09:53:40 PM
+Duplicate found for 1228118741 09:53:40 PM
+Successful update of Sale end date - SKU:10672162704 09:53:40 PM
+Checking for duplicate for 12281101143 09:53:40 PM
+Duplicate found for 10672162704 09:53:40 PM
+Checking for duplicate for 10672162705 09:53:40 PM
+Duplicate found for 12281101143 09:53:40 PM
+Checking for duplicate for 12281112143 09:53:40 PM
+Product sale_start_date updated for DB ID:39 09:53:40 PM
+Successful update of Sale start date - SKU:10672162705 09:53:40 PM
+Product sale_end_date updated for DB ID:39 09:53:40 PM
+Successful update of Sale end date - SKU:10672162705 09:53:40 PM
+Duplicate found for 10672162705 09:53:40 PM
+Checking for duplicate for 10672162706 09:53:40 PM
+Duplicate found for 12281112143 09:53:40 PM
+Checking for duplicate for 12281187143 09:53:40 PM
+Product sale_start_date updated for DB ID:40 09:53:40 PM
+Successful update of Sale start date - SKU:10672162706 09:53:40 PM
+Duplicate found for 12281187143 09:53:40 PM
+Checking for duplicate for 1228110146 09:53:40 PM
+Product sale_end_date updated for DB ID:40 09:53:40 PM
+Successful update of Sale end date - SKU:10672162706 09:53:40 PM
+Duplicate found for 10672162706 09:53:40 PM
+Checking for duplicate for 10672162707 09:53:40 PM
+Duplicate found for 1228110146 09:53:40 PM
+Checking for duplicate for 1228111246 09:53:40 PM
+Duplicate found for 1228111246 09:53:40 PM
+Checking for duplicate for 1228118746 09:53:40 PM
+Product sale_start_date updated for DB ID:41 09:53:40 PM
+Successful update of Sale start date - SKU:10672162707 09:53:40 PM
+Duplicate found for 1228118746 09:53:40 PM
+Checking for duplicate for 122811012 09:53:40 PM
+Product sale_end_date updated for DB ID:41 09:53:40 PM
+Successful update of Sale end date - SKU:10672162707 09:53:40 PM
+Duplicate found for 10672162707 09:53:40 PM
+Checking for duplicate for 10672162708 09:53:40 PM
+Duplicate found for 122811012 09:53:40 PM
+Checking for duplicate for 122811122 09:53:40 PM
+Product sale_start_date updated for DB ID:42 09:53:40 PM
+Successful update of Sale start date - SKU:10672162708 09:53:40 PM
+Product sale_end_date updated for DB ID:42 09:53:40 PM
+Successful update of Sale end date - SKU:10672162708 09:53:40 PM
+Duplicate found for 10672162708 09:53:40 PM
+Checking for duplicate for 10672162709 09:53:40 PM
+Duplicate found for 122811122 09:53:41 PM
+Checking for duplicate for 122811872 09:53:41 PM
+Product sale_start_date updated for DB ID:43 09:53:41 PM
+Successful update of Sale start date - SKU:10672162709 09:53:41 PM
+Product sale_end_date updated for DB ID:43 09:53:41 PM
+Successful update of Sale end date - SKU:10672162709 09:53:41 PM
+Duplicate found for 10672162709 09:53:41 PM
+Checking for duplicate for 10672162710 09:53:41 PM
+Duplicate found for 122811872 09:53:41 PM
+Checking for duplicate for 1228142143 09:53:41 PM
+Product sale_start_date updated for DB ID:44 09:53:41 PM
+Successful update of Sale start date - SKU:10672162710 09:53:41 PM
+Product sale_end_date updated for DB ID:44 09:53:41 PM
+Successful update of Sale end date - SKU:10672162710 09:53:41 PM
+Duplicate found for 10672162710 09:53:41 PM
+Checking for duplicate for 10672162711 09:53:41 PM
+Duplicate found for 1228142143 09:53:41 PM
+Checking for duplicate for 12281422 09:53:41 PM
+Product sale_start_date updated for DB ID:45 09:53:41 PM
+Successful update of Sale start date - SKU:10672162711 09:53:41 PM
+Product sale_end_date updated for DB ID:45 09:53:41 PM
+Successful update of Sale end date - SKU:10672162711 09:53:41 PM
+Duplicate found for 10672162711 09:53:41 PM
+Checking for duplicate for 10672162712 09:53:41 PM
+Duplicate found for 12281422 09:53:41 PM
+Checking for duplicate for 122814241 09:53:41 PM
+Product sale_start_date updated for DB ID:46 09:53:41 PM
+Successful update of Sale start date - SKU:10672162712 09:53:41 PM
+Product sale_end_date updated for DB ID:46 09:53:41 PM
+Successful update of Sale end date - SKU:10672162712 09:53:41 PM
+Duplicate found for 10672162712 09:53:41 PM
+Checking for duplicate for 10672162713 09:53:41 PM
+Duplicate found for 122814241 09:53:41 PM
+Checking for duplicate for 122814246 09:53:41 PM
+Duplicate found for 122814246 09:53:41 PM
+Checking for duplicate for 12281101347 09:53:41 PM
+Product sale_start_date updated for DB ID:47 09:53:41 PM
+Successful update of Sale start date - SKU:10672162713 09:53:41 PM
+Product sale_end_date updated for DB ID:47 09:53:41 PM
+Successful update of Sale end date - SKU:10672162713 09:53:41 PM
+Duplicate found for 10672162713 09:53:41 PM
+Checking for duplicate for 10672162714 09:53:41 PM
+Duplicate found for 12281101347 09:53:41 PM
+Checking for duplicate for 12281112347 09:53:41 PM
+Product sale_start_date updated for DB ID:48 09:53:41 PM
+Successful update of Sale start date - SKU:10672162714 09:53:41 PM
+Duplicate found for 12281112347 09:53:41 PM
+Checking for duplicate for 12281187347 09:53:41 PM
+Product sale_end_date updated for DB ID:48 09:53:41 PM
+Successful update of Sale end date - SKU:10672162714 09:53:41 PM
+Duplicate found for 10672162714 09:53:41 PM
+Checking for duplicate for 10672162715 09:53:41 PM
+Product sale_start_date updated for DB ID:49 09:53:41 PM
+Successful update of Sale start date - SKU:10672162715 09:53:41 PM
+Product sale_end_date updated for DB ID:49 09:53:41 PM
+Successful update of Sale end date - SKU:10672162715 09:53:41 PM
+Duplicate found for 10672162715 09:53:41 PM
+Checking for duplicate for 10672162716 09:53:41 PM
+Duplicate found for 12281187347 09:53:41 PM
+Checking for duplicate for 1228142347 09:53:41 PM
+Product sale_start_date updated for DB ID:50 09:53:41 PM
+Successful update of Sale start date - SKU:10672162716 09:53:41 PM
+Product sale_end_date updated for DB ID:50 09:53:41 PM
+Successful update of Sale end date - SKU:10672162716 09:53:41 PM
+Duplicate found for 10672162716 09:53:41 PM
+Checking for duplicate for 10673162444 09:53:41 PM
+Duplicate found for 1228142347 09:53:41 PM
+Checking for duplicate for 1228110179 09:53:41 PM
+Product sale_start_date updated for DB ID:51 09:53:41 PM
+Successful update of Sale start date - SKU:10673162444 09:53:41 PM
+Product sale_end_date updated for DB ID:51 09:53:41 PM
+Successful update of Sale end date - SKU:10673162444 09:53:41 PM
+Duplicate found for 10673162444 09:53:41 PM
+Checking for duplicate for 10673162446 09:53:41 PM
+Duplicate found for 1228110179 09:53:41 PM
+Checking for duplicate for 1228111279 09:53:41 PM
+Product sale_start_date updated for DB ID:52 09:53:41 PM
+Successful update of Sale start date - SKU:10673162446 09:53:41 PM
+Product sale_end_date updated for DB ID:52 09:53:41 PM
+Successful update of Sale end date - SKU:10673162446 09:53:41 PM
+Duplicate found for 10673162446 09:53:41 PM
+Checking for duplicate for 10673162449 09:53:41 PM
+Duplicate found for 1228111279 09:53:41 PM
+Checking for duplicate for 1228118779 09:53:41 PM
+Duplicate found for 1228118779 09:53:42 PM
+Checking for duplicate for 122814279 09:53:42 PM
+Duplicate found for 122814279 09:53:42 PM
+Checking for duplicate for 1228110143 09:53:42 PM
+Product sale_start_date updated for DB ID:53 09:53:42 PM
+Successful update of Sale start date - SKU:10673162449 09:53:42 PM
+Product sale_end_date updated for DB ID:53 09:53:42 PM
+Successful update of Sale end date - SKU:10673162449 09:53:42 PM
+Duplicate found for 1228110143 09:53:42 PM
+Duplicate found for 10673162449 09:53:42 PM
+Checking for duplicate for 1228111243 09:53:42 PM
+Checking for duplicate for 10673162594 09:53:42 PM
+Product sale_start_date updated for DB ID:54 09:53:42 PM
+Successful update of Sale start date - SKU:10673162594 09:53:42 PM
+Product sale_end_date updated for DB ID:54 09:53:42 PM
+Successful update of Sale end date - SKU:10673162594 09:53:42 PM
+Duplicate found for 10673162594 09:53:42 PM
+Checking for duplicate for 10673162595 09:53:42 PM
+Duplicate found for 1228111243 09:53:42 PM
+Checking for duplicate for 1228118743 09:53:42 PM
+Product sale_start_date updated for DB ID:55 09:53:42 PM
+Successful update of Sale start date - SKU:10673162595 09:53:42 PM
+Duplicate found for 1228118743 09:53:42 PM
+Checking for duplicate for 122814243 09:53:42 PM
+Product sale_end_date updated for DB ID:55 09:53:42 PM
+Successful update of Sale end date - SKU:10673162595 09:53:42 PM
+Duplicate found for 10673162595 09:53:42 PM
+Checking for duplicate for 10673162596 09:53:42 PM
+Duplicate found for 122814243 09:53:42 PM
+Checking for duplicate for 12341535452 09:53:42 PM
+Product sale_start_date updated for DB ID:56 09:53:42 PM
+Successful update of Sale start date - SKU:10673162596 09:53:42 PM
+Product sale_end_date updated for DB ID:56 09:53:42 PM
+Successful update of Sale end date - SKU:10673162596 09:53:42 PM
+Duplicate found for 12341535452 09:53:42 PM
+Duplicate found for 10673162596 09:53:42 PM
+Checking for duplicate for 12341537851 09:53:42 PM
+Checking for duplicate for 10673162597 09:53:42 PM
+Product sale_start_date updated for DB ID:57 09:53:42 PM
+Successful update of Sale start date - SKU:10673162597 09:53:42 PM
+Duplicate found for 12341537851 09:53:42 PM
+Checking for duplicate for 12341538545 09:53:42 PM
+Product sale_end_date updated for DB ID:57 09:53:42 PM
+Successful update of Sale end date - SKU:10673162597 09:53:42 PM
+Duplicate found for 10673162597 09:53:42 PM
+Checking for duplicate for 10673162598 09:53:42 PM
+Duplicate found for 12341538545 09:53:42 PM
+Checking for duplicate for 12341538546 09:53:42 PM
+Product sale_start_date updated for DB ID:58 09:53:42 PM
+Successful update of Sale start date - SKU:10673162598 09:53:42 PM
+Duplicate found for 12341538546 09:53:42 PM
+Checking for duplicate for 12341538547 09:53:42 PM
+Product sale_end_date updated for DB ID:58 09:53:42 PM
+Successful update of Sale end date - SKU:10673162598 09:53:42 PM
+Duplicate found for 10673162598 09:53:42 PM
+Checking for duplicate for 10673162599 09:53:42 PM
+Duplicate found for 12341538547 09:53:42 PM
+Checking for duplicate for 12341538548 09:53:42 PM
+Product sale_start_date updated for DB ID:59 09:53:42 PM
+Successful update of Sale start date - SKU:10673162599 09:53:42 PM
+Product sale_end_date updated for DB ID:59 09:53:42 PM
+Successful update of Sale end date - SKU:10673162599 09:53:42 PM
+Duplicate found for 10673162599 09:53:42 PM
+Checking for duplicate for 10673162600 09:53:42 PM
+Duplicate found for 12341538548 09:53:42 PM
+Checking for duplicate for 12342538645 09:53:42 PM
+Duplicate found for 12342538645 09:53:42 PM
+Checking for duplicate for 12342538646 09:53:42 PM
+Product sale_start_date updated for DB ID:60 09:53:42 PM
+Successful update of Sale start date - SKU:10673162600 09:53:42 PM
+Duplicate found for 12342538646 09:53:42 PM
+Checking for duplicate for 12342538647 09:53:42 PM
+Product sale_end_date updated for DB ID:60 09:53:42 PM
+Successful update of Sale end date - SKU:10673162600 09:53:42 PM
+Duplicate found for 10673162600 09:53:42 PM
+Checking for duplicate for 10673162601 09:53:42 PM
+Duplicate found for 12342538647 09:53:42 PM
+Checking for duplicate for 12342538648 09:53:42 PM
+Product sale_start_date updated for DB ID:61 09:53:43 PM
+Successful update of Sale start date - SKU:10673162601 09:53:43 PM
+Duplicate found for 12342538648 09:53:43 PM
+Checking for duplicate for 12342538649 09:53:43 PM
+Product sale_end_date updated for DB ID:61 09:53:43 PM
+Successful update of Sale end date - SKU:10673162601 09:53:43 PM
+Duplicate found for 10673162601 09:53:43 PM
+Checking for duplicate for 10673162602 09:53:43 PM
+Duplicate found for 12342538649 09:53:43 PM
+Checking for duplicate for 12342538651 09:53:43 PM
+Duplicate found for 12342538651 09:53:43 PM
+Checking for duplicate for 12342538652 09:53:43 PM
+Product sale_start_date updated for DB ID:62 09:53:43 PM
+Successful update of Sale start date - SKU:10673162602 09:53:43 PM
+Product sale_end_date updated for DB ID:62 09:53:43 PM
+Successful update of Sale end date - SKU:10673162602 09:53:43 PM
+Duplicate found for 10673162602 09:53:43 PM
+Checking for duplicate for 10673162613 09:53:43 PM
+Duplicate found for 12342538652 09:53:43 PM
+Checking for duplicate for 12342538653 09:53:43 PM
+Product sale_start_date updated for DB ID:63 09:53:43 PM
+Successful update of Sale start date - SKU:10673162613 09:53:43 PM
+Product sale_end_date updated for DB ID:63 09:53:43 PM
+Successful update of Sale end date - SKU:10673162613 09:53:43 PM
+Duplicate found for 10673162613 09:53:43 PM
+Checking for duplicate for 10673162614 09:53:43 PM
+Duplicate found for 12342538653 09:53:43 PM
+Checking for duplicate for 12342538655 09:53:43 PM
+Duplicate found for 12342538655 09:53:43 PM
+Checking for duplicate for 12342538656 09:53:43 PM
+Product sale_start_date updated for DB ID:64 09:53:43 PM
+Successful update of Sale start date - SKU:10673162614 09:53:43 PM
+Product sale_end_date updated for DB ID:64 09:53:43 PM
+Successful update of Sale end date - SKU:10673162614 09:53:43 PM
+Duplicate found for 10673162614 09:53:43 PM
+Checking for duplicate for 10673162615 09:53:43 PM
+Duplicate found for 12342538656 09:53:43 PM
+Checking for duplicate for 12342538657 09:53:43 PM
+Product sale_start_date updated for DB ID:65 09:53:43 PM
+Successful update of Sale start date - SKU:10673162615 09:53:43 PM
+Product sale_end_date updated for DB ID:65 09:53:43 PM
+Successful update of Sale end date - SKU:10673162615 09:53:43 PM
+Duplicate found for 10673162615 09:53:43 PM
+Checking for duplicate for 10673162616 09:53:43 PM
+Duplicate found for 12342538657 09:53:43 PM
+Checking for duplicate for 12343538784 09:53:43 PM
+Duplicate found for 12343538784 09:53:43 PM
+Checking for duplicate for 12343538785 09:53:43 PM
+Product sale_start_date updated for DB ID:66 09:53:43 PM
+Successful update of Sale start date - SKU:10673162616 09:53:43 PM
+Product sale_end_date updated for DB ID:66 09:53:43 PM
+Successful update of Sale end date - SKU:10673162616 09:53:43 PM
+Duplicate found for 10673162616 09:53:43 PM
+Checking for duplicate for 10673162617 09:53:43 PM
+Duplicate found for 12343538785 09:53:43 PM
+Checking for duplicate for 12343538786 09:53:43 PM
+Product sale_start_date updated for DB ID:67 09:53:43 PM
+Successful update of Sale start date - SKU:10673162617 09:53:43 PM
+Product sale_end_date updated for DB ID:67 09:53:43 PM
+Successful update of Sale end date - SKU:10673162617 09:53:43 PM
+Duplicate found for 10673162617 09:53:43 PM
+Checking for duplicate for 10673162618 09:53:43 PM
+Duplicate found for 12343538786 09:53:43 PM
+Checking for duplicate for 12343538788 09:53:43 PM
+Duplicate found for 12343538788 09:53:43 PM
+Checking for duplicate for 12343538789 09:53:43 PM
+Product sale_start_date updated for DB ID:68 09:53:43 PM
+Successful update of Sale start date - SKU:10673162618 09:53:43 PM
+Duplicate found for 12343538789 09:53:43 PM
+Checking for duplicate for 12343538790 09:53:43 PM
+Product sale_end_date updated for DB ID:68 09:53:43 PM
+Successful update of Sale end date - SKU:10673162618 09:53:43 PM
+Duplicate found for 10673162618 09:53:43 PM
+Checking for duplicate for 10673162619 09:53:43 PM
+Duplicate found for 12343538790 09:53:43 PM
+Checking for duplicate for 12343538791 09:53:43 PM
+Duplicate found for 12343538791 09:53:43 PM
+Checking for duplicate for 12344538881 09:53:43 PM
+Product sale_start_date updated for DB ID:69 09:53:43 PM
+Successful update of Sale start date - SKU:10673162619 09:53:43 PM
+Duplicate found for 12344538881 09:53:43 PM
+Checking for duplicate for 12344538882 09:53:43 PM
+Product sale_end_date updated for DB ID:69 09:53:43 PM
+Successful update of Sale end date - SKU:10673162619 09:53:43 PM
+Duplicate found for 10673162619 09:53:43 PM
+Checking for duplicate for 10673162620 09:53:43 PM
+Duplicate found for 12344538882 09:53:43 PM
+Checking for duplicate for 12344538883 09:53:43 PM
+Product sale_start_date updated for DB ID:70 09:53:43 PM
+Successful update of Sale start date - SKU:10673162620 09:53:43 PM
+Product sale_end_date updated for DB ID:70 09:53:43 PM
+Successful update of Sale end date - SKU:10673162620 09:53:43 PM
+Duplicate found for 10673162620 09:53:43 PM
+Checking for duplicate for 10673162447 09:53:43 PM
+Duplicate found for 12344538883 09:53:43 PM
+Checking for duplicate for 12344538885 09:53:43 PM
+Product sale_start_date updated for DB ID:71 09:53:43 PM
+Successful update of Sale start date - SKU:10673162447 09:53:43 PM
+Duplicate found for 12344538885 09:53:44 PM
+Checking for duplicate for 12344538886 09:53:44 PM
+Product sale_end_date updated for DB ID:71 09:53:44 PM
+Successful update of Sale end date - SKU:10673162447 09:53:44 PM
+Duplicate found for 10673162447 09:53:44 PM
+Checking for duplicate for 10673162621 09:53:44 PM
+Duplicate found for 12344538886 09:53:44 PM
+Checking for duplicate for 12344538887 09:53:44 PM
+Duplicate found for 12344538887 09:53:44 PM
+Checking for duplicate for 12344538888 09:53:44 PM
+Product sale_start_date updated for DB ID:72 09:53:44 PM
+Successful update of Sale start date - SKU:10673162621 09:53:44 PM
+Product sale_end_date updated for DB ID:72 09:53:44 PM
+Successful update of Sale end date - SKU:10673162621 09:53:44 PM
+Duplicate found for 10673162621 09:53:44 PM
+Checking for duplicate for 10673162622 09:53:44 PM
+Duplicate found for 12344538888 09:53:44 PM
+Checking for duplicate for 12344538884 09:53:44 PM
+Product sale_start_date updated for DB ID:73 09:53:44 PM
+Successful update of Sale start date - SKU:10673162622 09:53:44 PM
+Duplicate found for 12344538884 09:53:44 PM
+Checking for duplicate for 123781318317 09:53:44 PM
+Product sale_end_date updated for DB ID:73 09:53:44 PM
+Successful update of Sale end date - SKU:10673162622 09:53:44 PM
+Duplicate found for 10673162622 09:53:44 PM
+Checking for duplicate for 10673162623 09:53:44 PM
+Duplicate found for 123781318317 09:53:44 PM
+Checking for duplicate for 123781318316 09:53:44 PM
+Product sale_start_date updated for DB ID:74 09:53:44 PM
+Successful update of Sale start date - SKU:10673162623 09:53:44 PM
+Product sale_end_date updated for DB ID:74 09:53:44 PM
+Successful update of Sale end date - SKU:10673162623 09:53:44 PM
+Duplicate found for 10673162623 09:53:44 PM
+Checking for duplicate for 10673162624 09:53:44 PM
+Duplicate found for 123781318316 09:53:44 PM
+Checking for duplicate for 123781318315 09:53:44 PM
+Duplicate found for 123781318315 09:53:44 PM
+Checking for duplicate for 123781318318 09:53:44 PM
+Product sale_start_date updated for DB ID:75 09:53:44 PM
+Successful update of Sale start date - SKU:10673162624 09:53:44 PM
+Duplicate found for 123781318318 09:53:44 PM
+Checking for duplicate for 123781315542 09:53:44 PM
+Product sale_end_date updated for DB ID:75 09:53:44 PM
+Successful update of Sale end date - SKU:10673162624 09:53:44 PM
+Duplicate found for 10673162624 09:53:44 PM
+Checking for duplicate for 10673162625 09:53:44 PM
+Duplicate found for 123781315542 09:53:44 PM
+Checking for duplicate for 123781315521 09:53:44 PM
+Product sale_start_date updated for DB ID:76 09:53:44 PM
+Successful update of Sale start date - SKU:10673162625 09:53:44 PM
+Duplicate found for 123781315521 09:53:44 PM
+Checking for duplicate for 123781315212 09:53:44 PM
+Product sale_end_date updated for DB ID:76 09:53:44 PM
+Successful update of Sale end date - SKU:10673162625 09:53:44 PM
+Duplicate found for 10673162625 09:53:44 PM
+Checking for duplicate for 10673162626 09:53:44 PM
+Duplicate found for 123781315212 09:53:44 PM
+Checking for duplicate for 12409534656 09:53:44 PM
+Product sale_start_date updated for DB ID:77 09:53:44 PM
+Successful update of Sale start date - SKU:10673162626 09:53:44 PM
+Product sale_end_date updated for DB ID:77 09:53:44 PM
+Successful update of Sale end date - SKU:10673162626 09:53:44 PM
+Duplicate found for 10673162626 09:53:44 PM
+Checking for duplicate for 10673162627 09:53:44 PM
+Duplicate found for 12409534656 09:53:44 PM
+Checking for duplicate for 12409533213 09:53:44 PM
+Product sale_start_date updated for DB ID:78 09:53:45 PM
+Successful update of Sale start date - SKU:10673162627 09:53:45 PM
+Duplicate found for 12409533213 09:53:45 PM
+Checking for duplicate for 12409533214 09:53:45 PM
+Product sale_end_date updated for DB ID:78 09:53:45 PM
+Successful update of Sale end date - SKU:10673162627 09:53:45 PM
+Duplicate found for 10673162627 09:53:45 PM
+Checking for duplicate for 10673162628 09:53:45 PM
+Duplicate found for 12409533214 09:53:45 PM
+Checking for duplicate for 12409533216 09:53:45 PM
+Product sale_start_date updated for DB ID:79 09:53:45 PM
+Successful update of Sale start date - SKU:10673162628 09:53:45 PM
+Product sale_end_date updated for DB ID:79 09:53:45 PM
+Successful update of Sale end date - SKU:10673162628 09:53:45 PM
+Duplicate found for 10673162628 09:53:45 PM
+Checking for duplicate for 10673162629 09:53:45 PM
+Duplicate found for 12409533216 09:53:45 PM
+Checking for duplicate for 12409533217 09:53:45 PM
+Product sale_start_date updated for DB ID:80 09:53:45 PM
+Successful update of Sale start date - SKU:10673162629 09:53:45 PM
+Duplicate found for 12409533217 09:53:45 PM
+Checking for duplicate for 12409533218 09:53:45 PM
+Product sale_end_date updated for DB ID:80 09:53:45 PM
+Successful update of Sale end date - SKU:10673162629 09:53:45 PM
+Duplicate found for 10673162629 09:53:45 PM
+Checking for duplicate for 10673162630 09:53:45 PM
+Duplicate found for 12409533218 09:53:45 PM
+Checking for duplicate for 12409533219 09:53:45 PM
+Duplicate found for 12409533219 09:53:45 PM
+Checking for duplicate for 12409533220 09:53:45 PM
+Product sale_start_date updated for DB ID:81 09:53:45 PM
+Successful update of Sale start date - SKU:10673162630 09:53:45 PM
+Product sale_end_date updated for DB ID:81 09:53:45 PM
+Successful update of Sale end date - SKU:10673162630 09:53:45 PM
+Duplicate found for 10673162630 09:53:45 PM
+Checking for duplicate for 10673162631 09:53:45 PM
+Duplicate found for 12409533220 09:53:45 PM
+Checking for duplicate for 12409533221 09:53:45 PM
+Product sale_start_date updated for DB ID:82 09:53:45 PM
+Successful update of Sale start date - SKU:10673162631 09:53:45 PM
+Product sale_end_date updated for DB ID:82 09:53:45 PM
+Successful update of Sale end date - SKU:10673162631 09:53:45 PM
+Duplicate found for 10673162631 09:53:45 PM
+Checking for duplicate for 10673162632 09:53:45 PM
+Duplicate found for 12409533221 09:53:45 PM
+Checking for duplicate for 125204644 09:53:45 PM
+Product sale_start_date updated for DB ID:83 09:53:45 PM
+Successful update of Sale start date - SKU:10673162632 09:53:45 PM
+Product sale_end_date updated for DB ID:83 09:53:45 PM
+Successful update of Sale end date - SKU:10673162632 09:53:45 PM
+Duplicate found for 10673162632 09:53:45 PM
+Checking for duplicate for 10673162633 09:53:45 PM
+Duplicate found for 125204644 09:53:45 PM
+Checking for duplicate for 125204744 09:53:45 PM
+Product sale_start_date updated for DB ID:84 09:53:45 PM
+Successful update of Sale start date - SKU:10673162633 09:53:45 PM
+Product sale_end_date updated for DB ID:84 09:53:45 PM
+Successful update of Sale end date - SKU:10673162633 09:53:45 PM
+Duplicate found for 10673162633 09:53:45 PM
+Checking for duplicate for 10673162634 09:53:45 PM
+Duplicate found for 125204744 09:53:46 PM
+Checking for duplicate for 125204844 09:53:46 PM
+Product sale_start_date updated for DB ID:85 09:53:46 PM
+Successful update of Sale start date - SKU:10673162634 09:53:46 PM
+Product sale_end_date updated for DB ID:85 09:53:46 PM
+Successful update of Sale end date - SKU:10673162634 09:53:46 PM
+Duplicate found for 10673162634 09:53:46 PM
+Checking for duplicate for 10674163671 09:53:46 PM
+Duplicate found for 125204844 09:53:46 PM
+Checking for duplicate for 125214686 09:53:46 PM
+Product sale_start_date updated for DB ID:86 09:53:46 PM
+Successful update of Sale start date - SKU:10674163671 09:53:46 PM
+Product sale_end_date updated for DB ID:86 09:53:46 PM
+Successful update of Sale end date - SKU:10674163671 09:53:46 PM
+Duplicate found for 10674163671 09:53:46 PM
+Checking for duplicate for 10674163672 09:53:46 PM
+Duplicate found for 125214686 09:53:46 PM
+Checking for duplicate for 125214886 09:53:46 PM
+Product sale_start_date updated for DB ID:87 09:53:46 PM
+Successful update of Sale start date - SKU:10674163672 09:53:46 PM
+Product sale_end_date updated for DB ID:87 09:53:46 PM
+Successful update of Sale end date - SKU:10674163672 09:53:46 PM
+Duplicate found for 10674163672 09:53:46 PM
+Checking for duplicate for 10674163673 09:53:46 PM
+Duplicate found for 125214886 09:53:46 PM
+Checking for duplicate for 125224625 09:53:46 PM
+Product sale_start_date updated for DB ID:88 09:53:46 PM
+Successful update of Sale start date - SKU:10674163673 09:53:46 PM
+Product sale_end_date updated for DB ID:88 09:53:46 PM
+Successful update of Sale end date - SKU:10674163673 09:53:46 PM
+Duplicate found for 10674163673 09:53:46 PM
+Checking for duplicate for 10674163674 09:53:46 PM
+Duplicate found for 125224625 09:53:46 PM
+Checking for duplicate for 125224825 09:53:46 PM
+Product sale_start_date updated for DB ID:89 09:53:46 PM
+Successful update of Sale start date - SKU:10674163674 09:53:46 PM
+Product sale_end_date updated for DB ID:89 09:53:46 PM
+Successful update of Sale end date - SKU:10674163674 09:53:46 PM
+Duplicate found for 10674163674 09:53:46 PM
+Checking for duplicate for 10674163675 09:53:46 PM
+Duplicate found for 125224825 09:53:46 PM
+Checking for duplicate for 125224925 09:53:46 PM
+Product sale_start_date updated for DB ID:90 09:53:46 PM
+Successful update of Sale start date - SKU:10674163675 09:53:46 PM
+Product sale_end_date updated for DB ID:90 09:53:46 PM
+Successful update of Sale end date - SKU:10674163675 09:53:46 PM
+Duplicate found for 10674163675 09:53:46 PM
+Checking for duplicate for 10674163676 09:53:46 PM
+Duplicate found for 125224925 09:53:46 PM
+Checking for duplicate for 125225025 09:53:46 PM
+Product sale_start_date updated for DB ID:91 09:53:46 PM
+Successful update of Sale start date - SKU:10674163676 09:53:46 PM
+Product sale_end_date updated for DB ID:91 09:53:46 PM
+Successful update of Sale end date - SKU:10674163676 09:53:46 PM
+Duplicate found for 10674163676 09:53:46 PM
+Checking for duplicate for 10674163677 09:53:46 PM
+Duplicate found for 125225025 09:53:46 PM
+Checking for duplicate for 125234825 09:53:46 PM
+Product sale_start_date updated for DB ID:92 09:53:46 PM
+Successful update of Sale start date - SKU:10674163677 09:53:46 PM
+Product sale_end_date updated for DB ID:92 09:53:46 PM
+Successful update of Sale end date - SKU:10674163677 09:53:46 PM
+Duplicate found for 10674163677 09:53:46 PM
+Checking for duplicate for 10674163678 09:53:46 PM
+Duplicate found for 125234825 09:53:46 PM
+Checking for duplicate for 125234925 09:53:46 PM
+Product sale_start_date updated for DB ID:93 09:53:46 PM
+Successful update of Sale start date - SKU:10674163678 09:53:46 PM
+Product sale_end_date updated for DB ID:93 09:53:46 PM
+Successful update of Sale end date - SKU:10674163678 09:53:46 PM
+Duplicate found for 10674163678 09:53:46 PM
+Checking for duplicate for 10674163681 09:53:46 PM
+Duplicate found for 125234925 09:53:46 PM
+Checking for duplicate for 125235025 09:53:46 PM
+Product sale_start_date updated for DB ID:94 09:53:46 PM
+Successful update of Sale start date - SKU:10674163681 09:53:46 PM
+Product sale_end_date updated for DB ID:94 09:53:46 PM
+Successful update of Sale end date - SKU:10674163681 09:53:46 PM
+Duplicate found for 10674163681 09:53:46 PM
+Checking for duplicate for 10674163682 09:53:46 PM
+Duplicate found for 125235025 09:53:46 PM
+Checking for duplicate for 1252447165 09:53:46 PM
+Product sale_start_date updated for DB ID:95 09:53:46 PM
+Successful update of Sale start date - SKU:10674163682 09:53:46 PM
+Product sale_end_date updated for DB ID:95 09:53:46 PM
+Successful update of Sale end date - SKU:10674163682 09:53:46 PM
+Duplicate found for 10674163682 09:53:46 PM
+Checking for duplicate for 10674163683 09:53:46 PM
+Duplicate found for 1252447165 09:53:46 PM
+Checking for duplicate for 1252448165 09:53:46 PM
+Product sale_start_date updated for DB ID:96 09:53:46 PM
+Successful update of Sale start date - SKU:10674163683 09:53:46 PM
+Product sale_end_date updated for DB ID:96 09:53:46 PM
+Successful update of Sale end date - SKU:10674163683 09:53:46 PM
+Duplicate found for 10674163683 09:53:46 PM
+Checking for duplicate for 10674163684 09:53:46 PM
+Duplicate found for 1252448165 09:53:46 PM
+Checking for duplicate for 1252449165 09:53:46 PM
+Product sale_start_date updated for DB ID:97 09:53:46 PM
+Successful update of Sale start date - SKU:10674163684 09:53:46 PM
+Product sale_end_date updated for DB ID:97 09:53:46 PM
+Successful update of Sale end date - SKU:10674163684 09:53:46 PM
+Duplicate found for 10674163684 09:53:46 PM
+Checking for duplicate for 10674163685 09:53:46 PM
+Duplicate found for 1252449165 09:53:47 PM
+Checking for duplicate for 1252450165 09:53:47 PM
+Duplicate found for 1252450165 09:53:47 PM
+Checking for duplicate for 125254686 09:53:47 PM
+Product sale_start_date updated for DB ID:98 09:53:47 PM
+Successful update of Sale start date - SKU:10674163685 09:53:47 PM
+Product sale_end_date updated for DB ID:98 09:53:47 PM
+Successful update of Sale end date - SKU:10674163685 09:53:47 PM
+Duplicate found for 10674163685 09:53:47 PM
+Checking for duplicate for 10674163686 09:53:47 PM
+Duplicate found for 125254686 09:53:47 PM
+Checking for duplicate for 125254786 09:53:47 PM
+Product sale_start_date updated for DB ID:99 09:53:47 PM
+Successful update of Sale start date - SKU:10674163686 09:53:47 PM
+Product sale_end_date updated for DB ID:99 09:53:47 PM
+Successful update of Sale end date - SKU:10674163686 09:53:47 PM
+Duplicate found for 10674163686 09:53:47 PM
+Checking for duplicate for 10674163687 09:53:47 PM
+Duplicate found for 125254786 09:53:47 PM
+Checking for duplicate for 125254886 09:53:47 PM
+Product sale_start_date updated for DB ID:100 09:53:47 PM
+Successful update of Sale start date - SKU:10674163687 09:53:47 PM
+Product sale_end_date updated for DB ID:100 09:53:47 PM
+Successful update of Sale end date - SKU:10674163687 09:53:47 PM
+Duplicate found for 10674163687 09:53:47 PM
+Checking for duplicate for 10674163688 09:53:47 PM
+Duplicate found for 125254886 09:53:47 PM
+Checking for duplicate for 125258986 09:53:47 PM
+Product sale_start_date updated for DB ID:101 09:53:47 PM
+Successful update of Sale start date - SKU:10674163688 09:53:47 PM
+Product sale_end_date updated for DB ID:101 09:53:47 PM
+Successful update of Sale end date - SKU:10674163688 09:53:47 PM
+Duplicate found for 10674163688 09:53:47 PM
+Checking for duplicate for 10674163689 09:53:47 PM
+Duplicate found for 125258986 09:53:47 PM
+Checking for duplicate for 125264686 09:53:47 PM
+Product sale_start_date updated for DB ID:102 09:53:47 PM
+Successful update of Sale start date - SKU:10674163689 09:53:47 PM
+Product sale_end_date updated for DB ID:102 09:53:47 PM
+Successful update of Sale end date - SKU:10674163689 09:53:47 PM
+Duplicate found for 10674163689 09:53:47 PM
+Checking for duplicate for 10674163690 09:53:47 PM
+Duplicate found for 125264686 09:53:47 PM
+Checking for duplicate for 125264786 09:53:47 PM
+Product sale_start_date updated for DB ID:103 09:53:47 PM
+Successful update of Sale start date - SKU:10674163690 09:53:47 PM
+Product sale_end_date updated for DB ID:103 09:53:47 PM
+Successful update of Sale end date - SKU:10674163690 09:53:47 PM
+Duplicate found for 10674163690 09:53:47 PM
+Checking for duplicate for 10674163691 09:53:47 PM
+Duplicate found for 125264786 09:53:47 PM
+Checking for duplicate for 125264886 09:53:47 PM
+Product sale_start_date updated for DB ID:104 09:53:47 PM
+Successful update of Sale start date - SKU:10674163691 09:53:47 PM
+Product sale_end_date updated for DB ID:104 09:53:47 PM
+Successful update of Sale end date - SKU:10674163691 09:53:47 PM
+Duplicate found for 10674163691 09:53:47 PM
+Checking for duplicate for 10674163692 09:53:47 PM
+Duplicate found for 125264886 09:53:47 PM
+Checking for duplicate for 125268986 09:53:47 PM
+Product sale_start_date updated for DB ID:105 09:53:47 PM
+Successful update of Sale start date - SKU:10674163692 09:53:47 PM
+Product sale_end_date updated for DB ID:105 09:53:47 PM
+Successful update of Sale end date - SKU:10674163692 09:53:47 PM
+Duplicate found for 10674163692 09:53:47 PM
+Checking for duplicate for 10674163693 09:53:47 PM
+Duplicate found for 125268986 09:53:47 PM
+Checking for duplicate for 125274686 09:53:47 PM
+Product sale_start_date updated for DB ID:106 09:53:47 PM
+Successful update of Sale start date - SKU:10674163693 09:53:47 PM
+Product sale_end_date updated for DB ID:106 09:53:47 PM
+Successful update of Sale end date - SKU:10674163693 09:53:47 PM
+Duplicate found for 10674163693 09:53:47 PM
+Checking for duplicate for 10674163694 09:53:47 PM
+Duplicate found for 125274686 09:53:47 PM
+Checking for duplicate for 125274786 09:53:47 PM
+Product sale_start_date updated for DB ID:107 09:53:47 PM
+Successful update of Sale start date - SKU:10674163694 09:53:47 PM
+Product sale_end_date updated for DB ID:107 09:53:47 PM
+Successful update of Sale end date - SKU:10674163694 09:53:47 PM
+Duplicate found for 10674163694 09:53:47 PM
+Checking for duplicate for 10674163680 09:53:47 PM
+Duplicate found for 125274786 09:53:48 PM
+Checking for duplicate for 125274886 09:53:48 PM
+Product sale_start_date updated for DB ID:108 09:53:48 PM
+Successful update of Sale start date - SKU:10674163680 09:53:48 PM
+Product sale_end_date updated for DB ID:108 09:53:48 PM
+Successful update of Sale end date - SKU:10674163680 09:53:48 PM
+Duplicate found for 10674163680 09:53:48 PM
+Checking for duplicate for 1067553123 09:53:48 PM
+Duplicate found for 1067553123 09:53:48 PM
+Checking for duplicate for 1067553141 09:53:48 PM
+Duplicate found for 125274886 09:53:48 PM
+Checking for duplicate for 125278986 09:53:48 PM
+Duplicate found for 125278986 09:53:48 PM
+Checking for duplicate for 125284686 09:53:48 PM
+Duplicate found for 1067553141 09:53:48 PM
+Checking for duplicate for 1067553142 09:53:48 PM
+Duplicate found for 1067553142 09:53:48 PM
+Checking for duplicate for 1067553555 09:53:48 PM
+Duplicate found for 125284686 09:53:48 PM
+Checking for duplicate for 125284786 09:53:48 PM
+Duplicate found for 1067553555 09:53:48 PM
+Checking for duplicate for 10675531325 09:53:48 PM
+Duplicate found for 125284786 09:53:48 PM
+Checking for duplicate for 125284886 09:53:48 PM
+Duplicate found for 10675531325 09:53:48 PM
+Checking for duplicate for 10675533653 09:53:48 PM
+Duplicate found for 125284886 09:53:48 PM
+Checking for duplicate for 125288986 09:53:48 PM
+Duplicate found for 10675533653 09:53:48 PM
+Checking for duplicate for 10675533002 09:53:48 PM
+Duplicate found for 125288986 09:53:48 PM
+Checking for duplicate for 1252933563361 09:53:48 PM
+Duplicate found for 10675533002 09:53:48 PM
+Checking for duplicate for 10675537006 09:53:48 PM
+Duplicate found for 1252933563361 09:53:48 PM
+Checking for duplicate for 1252933563362 09:53:48 PM
+Duplicate found for 10675537006 09:53:48 PM
+Checking for duplicate for 10675537690 09:53:48 PM
+Duplicate found for 1252933563362 09:53:48 PM
+Checking for duplicate for 1252933563363 09:53:48 PM
+Duplicate found for 10675537690 09:53:48 PM
+Checking for duplicate for 10675531876 09:53:48 PM
+Duplicate found for 1252933563363 09:53:48 PM
+Checking for duplicate for 1253033573361 09:53:48 PM
+Duplicate found for 10675531876 09:53:48 PM
+Checking for duplicate for 10675534100 09:53:48 PM
+Duplicate found for 1253033573361 09:53:48 PM
+Checking for duplicate for 1253033573362 09:53:48 PM
+Duplicate found for 10675534100 09:53:48 PM
+Checking for duplicate for 10675534101 09:53:48 PM
+Duplicate found for 1253033573362 09:53:48 PM
+Checking for duplicate for 1253033573363 09:53:48 PM
+Duplicate found for 1253033573363 09:53:48 PM
+Checking for duplicate for 1253133583361 09:53:48 PM
+Duplicate found for 10675534101 09:53:49 PM
+Checking for duplicate for 10675534102 09:53:49 PM
+Duplicate found for 1253133583361 09:53:49 PM
+Checking for duplicate for 1253133583362 09:53:49 PM
+Duplicate found for 10675534102 09:53:49 PM
+Checking for duplicate for 10675534103 09:53:49 PM
+Duplicate found for 1253133583362 09:53:49 PM
+Checking for duplicate for 1253133583363 09:53:49 PM
+Duplicate found for 10675534103 09:53:49 PM
+Checking for duplicate for 10675534104 09:53:49 PM
+Duplicate found for 1253133583363 09:53:49 PM
+Checking for duplicate for 12544533641 09:53:49 PM
+Duplicate found for 10675534104 09:53:49 PM
+Checking for duplicate for 10675534105 09:53:49 PM
+Duplicate found for 12544533641 09:53:49 PM
+Checking for duplicate for 12544533642 09:53:49 PM
+Duplicate found for 10675534105 09:53:49 PM
+Checking for duplicate for 10675534106 09:53:49 PM
+Duplicate found for 12544533642 09:53:49 PM
+Checking for duplicate for 12544533643 09:53:49 PM
+Duplicate found for 10675534106 09:53:49 PM
+Checking for duplicate for 10675534107 09:53:49 PM
+Duplicate found for 10675534107 09:53:49 PM
+Checking for duplicate for 10675534108 09:53:49 PM
+Duplicate found for 12544533643 09:53:49 PM
+Checking for duplicate for 12544533644 09:53:49 PM
+Duplicate found for 12544533644 09:53:49 PM
+Checking for duplicate for 12544533661 09:53:49 PM
+Duplicate found for 10675534108 09:53:49 PM
+Checking for duplicate for 10675534109 09:53:49 PM
+Duplicate found for 12544533661 09:53:49 PM
+Checking for duplicate for 12544533663 09:53:49 PM
+Duplicate found for 10675534109 09:53:49 PM
+Checking for duplicate for 10675534110 09:53:49 PM
+Duplicate found for 10675534110 09:53:49 PM
+Checking for duplicate for 10675534112 09:53:49 PM
+Duplicate found for 12544533663 09:53:49 PM
+Checking for duplicate for 12544533664 09:53:49 PM
+Duplicate found for 10675534112 09:53:49 PM
+Checking for duplicate for 10675534113 09:53:49 PM
+Duplicate found for 12544533664 09:53:49 PM
+Checking for duplicate for 12544533665 09:53:49 PM
+Duplicate found for 10675534113 09:53:49 PM
+Checking for duplicate for 10675534114 09:53:49 PM
+Duplicate found for 12544533665 09:53:49 PM
+Checking for duplicate for 12544533666 09:53:49 PM
+Duplicate found for 10675534114 09:53:49 PM
+Checking for duplicate for 10675534115 09:53:49 PM
+Duplicate found for 12544533666 09:53:49 PM
+Checking for duplicate for 12544533667 09:53:49 PM
+Duplicate found for 12544533667 09:53:49 PM
+Checking for duplicate for 12544533668 09:53:49 PM
+Duplicate found for 10675534115 09:53:49 PM
+Checking for duplicate for 10675534116 09:53:49 PM
+Duplicate found for 12544533668 09:53:50 PM
+Checking for duplicate for 12544533669 09:53:50 PM
+Duplicate found for 10675534116 09:53:50 PM
+Checking for duplicate for 10675534117 09:53:50 PM
+Duplicate found for 12544533669 09:53:50 PM
+Checking for duplicate for 12544533670 09:53:50 PM
+Duplicate found for 10675534117 09:53:50 PM
+Checking for duplicate for 10675534118 09:53:50 PM
+Duplicate found for 12544533670 09:53:50 PM
+Checking for duplicate for 12544533631 09:53:50 PM
+Duplicate found for 12544533631 09:53:50 PM
+Checking for duplicate for 12544533632 09:53:50 PM
+Duplicate found for 10675534118 09:53:50 PM
+Checking for duplicate for 10675534119 09:53:50 PM
+Duplicate found for 12544533632 09:53:50 PM
+Checking for duplicate for 12544533633 09:53:51 PM
+Duplicate found for 10675534119 09:53:51 PM
+Checking for duplicate for 1067553260 09:53:51 PM
+Duplicate found for 1067553260 09:53:51 PM
+Checking for duplicate for 1067553138 09:53:51 PM
+Duplicate found for 1067553138 09:53:51 PM
+Checking for duplicate for 10675532154 09:53:51 PM
+Duplicate found for 12544533633 09:53:51 PM
+Checking for duplicate for 12544533634 09:53:51 PM
+Duplicate found for 10675532154 09:53:51 PM
+Checking for duplicate for 10675534568 09:53:51 PM
+Duplicate found for 10675534568 09:53:51 PM
+Checking for duplicate for 10675538672 09:53:51 PM
+Duplicate found for 10675538672 09:53:51 PM
+Checking for duplicate for 10675536812 09:53:51 PM
+Duplicate found for 12544533634 09:53:51 PM
+Checking for duplicate for 12544533635 09:53:51 PM
+Duplicate found for 10675536812 09:53:51 PM
+Checking for duplicate for 10678531212 09:53:51 PM
+Duplicate found for 10678531212 09:53:51 PM
+Checking for duplicate for 10678531213 09:53:51 PM
+Duplicate found for 10678531213 09:53:51 PM
+Checking for duplicate for 10678531208 09:53:51 PM
+Duplicate found for 12544533635 09:53:51 PM
+Checking for duplicate for 12544533636 09:53:51 PM
+Duplicate found for 10678531208 09:53:51 PM
+Checking for duplicate for 10678531214 09:53:51 PM
+Duplicate found for 10678531214 09:53:51 PM
+Checking for duplicate for 10678531215 09:53:51 PM
+Duplicate found for 10678531215 09:53:51 PM
+Checking for duplicate for 10678531209 09:53:51 PM
+Duplicate found for 12544533636 09:53:51 PM
+Checking for duplicate for 12544533637 09:53:51 PM
+Duplicate found for 10678531209 09:53:51 PM
+Checking for duplicate for 10678531216 09:53:51 PM
+Duplicate found for 12544533637 09:53:51 PM
+Checking for duplicate for 12544533638 09:53:51 PM
+Duplicate found for 10678531216 09:53:51 PM
+Checking for duplicate for 10678531210 09:53:51 PM
+Duplicate found for 10678531210 09:53:51 PM
+Checking for duplicate for 10678531217 09:53:51 PM
+Duplicate found for 10678531217 09:53:51 PM
+Checking for duplicate for 10678531218 09:53:51 PM
+Duplicate found for 10678531218 09:53:51 PM
+Checking for duplicate for 10678531203 09:53:51 PM
+Duplicate found for 12544533638 09:53:51 PM
+Checking for duplicate for 12544533639 09:53:51 PM
+Duplicate found for 10678531203 09:53:51 PM
+Checking for duplicate for 10678531219 09:53:51 PM
+Duplicate found for 12544533639 09:53:51 PM
+Checking for duplicate for 12544533640 09:53:51 PM
+Duplicate found for 12544533640 09:53:51 PM
+Checking for duplicate for 12544533701 09:53:51 PM
+Duplicate found for 12544533701 09:53:51 PM
+Checking for duplicate for 12544533702 09:53:51 PM
+Duplicate found for 10678531219 09:53:51 PM
+Checking for duplicate for 10678531220 09:53:51 PM
+Duplicate found for 12544533702 09:53:51 PM
+Checking for duplicate for 12544533703 09:53:51 PM
+Duplicate found for 10678531220 09:53:51 PM
+Checking for duplicate for 10678531221 09:53:51 PM
+Duplicate found for 10678531221 09:53:51 PM
+Checking for duplicate for 10678531223 09:53:51 PM
+Duplicate found for 10678531223 09:53:51 PM
+Checking for duplicate for 10678531224 09:53:51 PM
+Duplicate found for 10678531224 09:53:52 PM
+Checking for duplicate for 10678531225 09:53:52 PM
+Duplicate found for 12544533703 09:53:52 PM
+Checking for duplicate for 12544533705 09:53:52 PM
+Duplicate found for 10678531225 09:53:52 PM
+Checking for duplicate for 10678531227 09:53:52 PM
+Duplicate found for 10678531227 09:53:52 PM
+Checking for duplicate for 10678531228 09:53:52 PM
+Duplicate found for 10678531228 09:53:52 PM
+Checking for duplicate for 10678531229 09:53:52 PM
+Duplicate found for 10678531229 09:53:52 PM
+Checking for duplicate for 10678531230 09:53:52 PM
+Duplicate found for 10678531230 09:53:52 PM
+Checking for duplicate for 10678531231 09:53:52 PM
+Duplicate found for 12544533705 09:53:52 PM
+Checking for duplicate for 12544533706 09:53:52 PM
+Duplicate found for 10678531231 09:53:52 PM
+Checking for duplicate for 10678531232 09:53:52 PM
+Duplicate found for 10678531232 09:53:52 PM
+Checking for duplicate for 10678531233 09:53:52 PM
+Duplicate found for 10678531233 09:53:52 PM
+Checking for duplicate for 10678531234 09:53:52 PM
+Duplicate found for 12544533706 09:53:52 PM
+Checking for duplicate for 12544533707 09:53:52 PM
+Duplicate found for 10678531234 09:53:52 PM
+Checking for duplicate for 10678531235 09:53:52 PM
+Duplicate found for 10678531235 09:53:52 PM
+Checking for duplicate for 10678531236 09:53:52 PM
+Duplicate found for 10678531236 09:53:52 PM
+Checking for duplicate for 10678531237 09:53:52 PM
+Duplicate found for 10678531237 09:53:52 PM
+Checking for duplicate for 10678531238 09:53:52 PM
+Duplicate found for 12544533707 09:53:52 PM
+Checking for duplicate for 12544533708 09:53:52 PM
+Duplicate found for 10678531238 09:53:52 PM
+Checking for duplicate for 10678531241 09:53:52 PM
+Duplicate found for 10678531241 09:53:52 PM
+Checking for duplicate for 10678531242 09:53:52 PM
+Duplicate found for 10678531242 09:53:52 PM
+Checking for duplicate for 10678531243 09:53:52 PM
+Duplicate found for 10678531243 09:53:52 PM
+Checking for duplicate for 10678531206 09:53:52 PM
+Duplicate found for 10678531206 09:53:52 PM
+Checking for duplicate for 10678537039 09:53:52 PM
+Duplicate found for 12544533708 09:53:52 PM
+Checking for duplicate for 12544533709 09:53:52 PM
+Duplicate found for 10678537039 09:53:52 PM
+Checking for duplicate for 10678537044 09:53:52 PM
+Duplicate found for 10678537044 09:53:52 PM
+Checking for duplicate for 10678537047 09:53:52 PM
+Duplicate found for 10678537047 09:53:52 PM
+Checking for duplicate for 10678531226 09:53:52 PM
+Duplicate found for 10678531226 09:53:52 PM
+Checking for duplicate for 10678531239 09:53:52 PM
+Duplicate found for 10678531239 09:53:52 PM
+Checking for duplicate for 10678531240 09:53:52 PM
+Duplicate found for 12544533709 09:53:52 PM
+Checking for duplicate for 12544533710 09:53:52 PM
+Duplicate found for 10678531240 09:53:52 PM
+Checking for duplicate for 10683532000 09:53:52 PM
+Duplicate found for 10683532000 09:53:52 PM
+Checking for duplicate for 10683532001 09:53:52 PM
+Duplicate found for 10683532001 09:53:52 PM
+Checking for duplicate for 10683532002 09:53:52 PM
+Duplicate found for 12544533710 09:53:52 PM
+Checking for duplicate for 12545533671 09:53:52 PM
+Duplicate found for 10683532002 09:53:52 PM
+Checking for duplicate for 10683532003 09:53:52 PM
+Duplicate found for 10683532003 09:53:52 PM
+Checking for duplicate for 10683532004 09:53:52 PM
+Duplicate found for 10683532004 09:53:52 PM
+Checking for duplicate for 10683532005 09:53:52 PM
+Duplicate found for 10683532005 09:53:52 PM
+Checking for duplicate for 10683532006 09:53:52 PM
+Duplicate found for 12545533671 09:53:52 PM
+Checking for duplicate for 12545533672 09:53:52 PM
+Duplicate found for 10683532006 09:53:52 PM
+Checking for duplicate for 10683532007 09:53:52 PM
+Duplicate found for 10683532007 09:53:52 PM
+Checking for duplicate for 10683532008 09:53:52 PM
+Duplicate found for 10683532008 09:53:52 PM
+Checking for duplicate for 10683532009 09:53:52 PM
+Duplicate found for 12545533672 09:53:52 PM
+Checking for duplicate for 12545533673 09:53:52 PM
+Duplicate found for 10683532009 09:53:52 PM
+Checking for duplicate for 10683532010 09:53:52 PM
+Duplicate found for 10683532010 09:53:52 PM
+Checking for duplicate for 10683532011 09:53:52 PM
+Duplicate found for 12545533673 09:53:52 PM
+Checking for duplicate for 12545533674 09:53:52 PM
+Duplicate found for 10683532011 09:53:52 PM
+Checking for duplicate for 10683532012 09:53:52 PM
+Duplicate found for 12545533674 09:53:52 PM
+Checking for duplicate for 12545533675 09:53:52 PM
+Duplicate found for 10683532012 09:53:52 PM
+Checking for duplicate for 10683532013 09:53:52 PM
+Duplicate found for 10683532013 09:53:52 PM
+Checking for duplicate for 10683532014 09:53:52 PM
+Duplicate found for 10683532014 09:53:53 PM
+Checking for duplicate for 10683532015 09:53:53 PM
+Duplicate found for 10683532015 09:53:53 PM
+Checking for duplicate for 10683532016 09:53:53 PM
+Duplicate found for 12545533675 09:53:53 PM
+Checking for duplicate for 12545533676 09:53:53 PM
+Duplicate found for 10683532016 09:53:53 PM
+Checking for duplicate for 10683532017 09:53:53 PM
+Duplicate found for 10683532017 09:53:53 PM
+Checking for duplicate for 10683532018 09:53:53 PM
+Duplicate found for 10683532018 09:53:53 PM
+Checking for duplicate for 10683532019 09:53:53 PM
+Duplicate found for 10683532019 09:53:53 PM
+Checking for duplicate for 10683532020 09:53:53 PM
+Duplicate found for 10683532020 09:53:53 PM
+Checking for duplicate for 10684129353 09:53:53 PM
+Duplicate found for 12545533676 09:53:53 PM
+Checking for duplicate for 12545533677 09:53:53 PM
+Duplicate found for 10684129353 09:53:53 PM
+Checking for duplicate for 10684129366 09:53:53 PM
+Duplicate found for 12545533677 09:53:53 PM
+Checking for duplicate for 12545533678 09:53:53 PM
+Duplicate found for 12545533678 09:53:53 PM
+Checking for duplicate for 12545533679 09:53:53 PM
+Duplicate found for 10684129366 09:53:53 PM
+Checking for duplicate for 10684129368 09:53:53 PM
+Duplicate found for 12545533679 09:53:53 PM
+Checking for duplicate for 12545533680 09:53:53 PM
+Duplicate found for 10684129368 09:53:53 PM
+Checking for duplicate for 10684129810 09:53:53 PM
+Duplicate found for 12545533680 09:53:54 PM
+Checking for duplicate for 12545533681 09:53:54 PM
+Duplicate found for 10684129810 09:53:54 PM
+Checking for duplicate for 10684129811 09:53:54 PM
+Duplicate found for 12545533681 09:53:54 PM
+Checking for duplicate for 12545533682 09:53:54 PM
+Duplicate found for 10684129811 09:53:54 PM
+Checking for duplicate for 10684129812 09:53:54 PM
+Duplicate found for 12545533682 09:53:54 PM
+Checking for duplicate for 12545533683 09:53:54 PM
+Duplicate found for 10684129812 09:53:54 PM
+Checking for duplicate for 10684129814 09:53:54 PM
+Duplicate found for 12545533683 09:53:54 PM
+Checking for duplicate for 12545533685 09:53:54 PM
+Duplicate found for 10684129814 09:53:54 PM
+Checking for duplicate for 10684129815 09:53:54 PM
+Duplicate found for 12545533685 09:53:54 PM
+Checking for duplicate for 12545533686 09:53:54 PM
+Duplicate found for 10684129815 09:53:54 PM
+Checking for duplicate for 10684129816 09:53:54 PM
+Duplicate found for 12545533686 09:53:54 PM
+Checking for duplicate for 12545533711 09:53:54 PM
+Duplicate found for 10684129816 09:53:54 PM
+Checking for duplicate for 10684129817 09:53:54 PM
+Duplicate found for 12545533711 09:53:54 PM
+Checking for duplicate for 12545533712 09:53:54 PM
+Duplicate found for 10684129817 09:53:54 PM
+Checking for duplicate for 10684129818 09:53:54 PM
+Duplicate found for 12545533712 09:53:54 PM
+Checking for duplicate for 12545533713 09:53:54 PM
+Duplicate found for 10684129818 09:53:54 PM
+Checking for duplicate for 10684129819 09:53:54 PM
+Duplicate found for 12545533713 09:53:54 PM
+Checking for duplicate for 12545533714 09:53:54 PM
+Duplicate found for 10684129819 09:53:54 PM
+Checking for duplicate for 106841293656 09:53:54 PM
+Duplicate found for 12545533714 09:53:54 PM
+Checking for duplicate for 12545533715 09:53:54 PM
+Duplicate found for 106841293656 09:53:54 PM
+Checking for duplicate for 10685130490 09:53:54 PM
+Duplicate found for 12545533715 09:53:54 PM
+Checking for duplicate for 12545533716 09:53:54 PM
+Duplicate found for 10685130490 09:53:55 PM
+Checking for duplicate for 106851301034 09:53:55 PM
+Duplicate found for 12545533716 09:53:55 PM
+Checking for duplicate for 12545533717 09:53:55 PM
+Duplicate found for 12545533717 09:53:55 PM
+Checking for duplicate for 12545533718 09:53:55 PM
+Duplicate found for 106851301034 09:53:55 PM
+Checking for duplicate for 106851301036 09:53:55 PM
+Duplicate found for 106851301036 09:53:55 PM
+Checking for duplicate for 106851301037 09:53:55 PM
+Duplicate found for 106851301037 09:53:55 PM
+Checking for duplicate for 106851301038 09:53:55 PM
+Duplicate found for 12545533718 09:53:55 PM
+Checking for duplicate for 12545533719 09:53:55 PM
+Duplicate found for 12545533719 09:53:55 PM
+Checking for duplicate for 12545533720 09:53:55 PM
+Duplicate found for 106851301038 09:53:55 PM
+Checking for duplicate for 106851301039 09:53:55 PM
+Duplicate found for 12545533720 09:53:55 PM
+Checking for duplicate for 12545533721 09:53:55 PM
+Duplicate found for 12545533721 09:53:55 PM
+Checking for duplicate for 12545533722 09:53:55 PM
+Duplicate found for 106851301039 09:53:55 PM
+Checking for duplicate for 106851308212 09:53:55 PM
+Duplicate found for 12545533722 09:53:55 PM
+Checking for duplicate for 12545533723 09:53:55 PM
+Duplicate found for 106851308212 09:53:55 PM
+Checking for duplicate for 106851305014 09:53:55 PM
+Duplicate found for 12545533723 09:53:55 PM
+Checking for duplicate for 12545533724 09:53:55 PM
+Duplicate found for 12545533724 09:53:55 PM
+Checking for duplicate for 12545533725 09:53:55 PM
+Duplicate found for 106851305014 09:53:55 PM
+Checking for duplicate for 106881621113 09:53:55 PM
+Duplicate found for 12545533725 09:53:55 PM
+Checking for duplicate for 12545533726 09:53:55 PM
+Duplicate found for 106881621113 09:53:55 PM
+Checking for duplicate for 106881621114 09:53:55 PM
+Duplicate found for 12545533726 09:53:55 PM
+Checking for duplicate for 12545533727 09:53:55 PM
+Duplicate found for 12545533727 09:53:55 PM
+Checking for duplicate for 12545533728 09:53:55 PM
+Duplicate found for 106881621114 09:53:55 PM
+Checking for duplicate for 106881621115 09:53:55 PM
+Duplicate found for 12545533728 09:53:55 PM
+Checking for duplicate for 12545533729 09:53:55 PM
+Duplicate found for 106881621115 09:53:55 PM
+Checking for duplicate for 106881621116 09:53:55 PM
+Duplicate found for 12545533729 09:53:55 PM
+Checking for duplicate for 12546533201 09:53:55 PM
+Duplicate found for 106881621116 09:53:55 PM
+Checking for duplicate for 106881621117 09:53:55 PM
+Duplicate found for 12546533201 09:53:55 PM
+Checking for duplicate for 12546533302 09:53:55 PM
+Duplicate found for 12546533302 09:53:56 PM
+Checking for duplicate for 12546533303 09:53:56 PM
+Duplicate found for 106881621117 09:53:56 PM
+Checking for duplicate for 106881621118 09:53:56 PM
+Duplicate found for 12546533303 09:53:56 PM
+Checking for duplicate for 12546533304 09:53:56 PM
+Duplicate found for 106881621118 09:53:56 PM
+Checking for duplicate for 106881621119 09:53:56 PM
+Duplicate found for 12546533304 09:53:56 PM
+Checking for duplicate for 12546533305 09:53:56 PM
+Duplicate found for 12546533305 09:53:56 PM
+Checking for duplicate for 12546533306 09:53:56 PM
+Duplicate found for 12546533306 09:53:56 PM
+Checking for duplicate for 12546533307 09:53:56 PM
+Duplicate found for 106881621119 09:53:56 PM
+Checking for duplicate for 106881621120 09:53:56 PM
+Duplicate found for 106881621120 09:53:56 PM
+Checking for duplicate for 106881621121 09:53:56 PM
+Duplicate found for 12546533307 09:53:56 PM
+Checking for duplicate for 12546533308 09:53:56 PM
+Duplicate found for 106881621121 09:53:56 PM
+Checking for duplicate for 106881621122 09:53:56 PM
+Duplicate found for 106881621122 09:53:56 PM
+Checking for duplicate for 106881621123 09:53:56 PM
+Duplicate found for 106881621123 09:53:56 PM
+Checking for duplicate for 106881621124 09:53:56 PM
+Duplicate found for 106881621124 09:53:56 PM
+Checking for duplicate for 106881621125 09:53:56 PM
+Duplicate found for 106881621125 09:53:56 PM
+Checking for duplicate for 106881621126 09:53:56 PM
+Duplicate found for 12546533308 09:53:56 PM
+Checking for duplicate for 12546533309 09:53:56 PM
+Duplicate found for 106881621126 09:53:56 PM
+Checking for duplicate for 106881621127 09:53:56 PM
+Duplicate found for 106881621127 09:53:56 PM
+Checking for duplicate for 10693531063 09:53:56 PM
+Duplicate found for 10693531063 09:53:56 PM
+Checking for duplicate for 10693531064 09:53:56 PM
+Duplicate found for 10693531064 09:53:56 PM
+Checking for duplicate for 10693531065 09:53:56 PM
+Duplicate found for 12546533309 09:53:56 PM
+Checking for duplicate for 12546533310 09:53:56 PM
+Duplicate found for 10693531065 09:53:56 PM
+Checking for duplicate for 10693531066 09:53:56 PM
+Duplicate found for 10693531066 09:53:56 PM
+Checking for duplicate for 10693531067 09:53:56 PM
+Duplicate found for 10693531067 09:53:56 PM
+Checking for duplicate for 10693531068 09:53:56 PM
+Duplicate found for 10693531068 09:53:56 PM
+Checking for duplicate for 10693531069 09:53:56 PM
+Duplicate found for 12546533310 09:53:56 PM
+Checking for duplicate for 12546533311 09:53:56 PM
+Duplicate found for 10693531069 09:53:56 PM
+Checking for duplicate for 10693531070 09:53:56 PM
+Duplicate found for 10693531070 09:53:56 PM
+Checking for duplicate for 10693531071 09:53:56 PM
+Duplicate found for 10693531071 09:53:56 PM
+Checking for duplicate for 10693531072 09:53:56 PM
+Duplicate found for 10693531072 09:53:56 PM
+Checking for duplicate for 10693531073 09:53:56 PM
+Duplicate found for 12546533311 09:53:56 PM
+Checking for duplicate for 12546533312 09:53:56 PM
+Duplicate found for 10693531073 09:53:56 PM
+Checking for duplicate for 10693531074 09:53:56 PM
+Duplicate found for 12546533312 09:53:56 PM
+Checking for duplicate for 12546533313 09:53:56 PM
+Duplicate found for 10693531074 09:53:56 PM
+Checking for duplicate for 10693531598 09:53:56 PM
+Duplicate found for 10693531598 09:53:56 PM
+Checking for duplicate for 10693531599 09:53:56 PM
+Duplicate found for 10693531599 09:53:56 PM
+Checking for duplicate for 10693531567 09:53:56 PM
+Duplicate found for 12546533313 09:53:56 PM
+Checking for duplicate for 12546533314 09:53:56 PM
+Duplicate found for 10693531567 09:53:57 PM
+Checking for duplicate for 10693531568 09:53:57 PM
+Duplicate found for 10693531568 09:53:57 PM
+Checking for duplicate for 10693531654 09:53:57 PM
+Duplicate found for 12546533314 09:53:57 PM
+Checking for duplicate for 12546533315 09:53:57 PM
+Duplicate found for 10693531654 09:53:57 PM
+Checking for duplicate for 10693531499 09:53:57 PM
+Duplicate found for 10693531499 09:53:57 PM
+Checking for duplicate for 10693533001 09:53:57 PM
+Duplicate found for 10693533001 09:53:57 PM
+Checking for duplicate for 10693532587 09:53:57 PM
+Duplicate found for 10693532587 09:53:57 PM
+Checking for duplicate for 106941291078 09:53:57 PM
+Duplicate found for 12546533315 09:53:57 PM
+Checking for duplicate for 12546533316 09:53:57 PM
+Duplicate found for 106941291078 09:53:57 PM
+Checking for duplicate for 106941291079 09:53:57 PM
+Duplicate found for 106941291079 09:53:57 PM
+Checking for duplicate for 106941291080 09:53:57 PM
+Duplicate found for 106941291080 09:53:57 PM
+Checking for duplicate for 106941291081 09:53:57 PM
+Duplicate found for 106941291081 09:53:57 PM
+Checking for duplicate for 106941291082 09:53:57 PM
+Duplicate found for 12546533316 09:53:57 PM
+Checking for duplicate for 12546533317 09:53:57 PM
+Duplicate found for 106941291082 09:53:57 PM
+Checking for duplicate for 106941291083 09:53:57 PM
+Duplicate found for 106941291083 09:53:57 PM
+Checking for duplicate for 106941291084 09:53:57 PM
+Duplicate found for 106941291084 09:53:57 PM
+Checking for duplicate for 106941291085 09:53:57 PM
+Duplicate found for 106941291085 09:53:57 PM
+Checking for duplicate for 106941291086 09:53:57 PM
+Duplicate found for 106941291086 09:53:57 PM
+Checking for duplicate for 106941291076 09:53:57 PM
+Duplicate found for 12546533317 09:53:57 PM
+Checking for duplicate for 12546533318 09:53:57 PM
+Duplicate found for 106941291076 09:53:57 PM
+Checking for duplicate for 106941291958 09:53:57 PM
+Duplicate found for 106941291958 09:53:57 PM
+Checking for duplicate for 106941291960 09:53:57 PM
+Duplicate found for 106941291960 09:53:57 PM
+Checking for duplicate for 106941291077 09:53:57 PM
+Duplicate found for 12546533318 09:53:57 PM
+Checking for duplicate for 12546533319 09:53:57 PM
+Duplicate found for 106941291077 09:53:57 PM
+Checking for duplicate for 106941291961 09:53:57 PM
+Duplicate found for 106941291961 09:53:57 PM
+Checking for duplicate for 106941293003 09:53:57 PM
+Duplicate found for 106941293003 09:53:57 PM
+Checking for duplicate for 106941293004 09:53:57 PM
+Duplicate found for 106941293004 09:53:57 PM
+Checking for duplicate for 106941293005 09:53:57 PM
+Duplicate found for 12546533319 09:53:57 PM
+Checking for duplicate for 12546533320 09:53:57 PM
+Duplicate found for 106941293005 09:53:57 PM
+Checking for duplicate for 106941293006 09:53:57 PM
+Duplicate found for 106941293006 09:53:57 PM
+Checking for duplicate for 107386180 09:53:57 PM
+Duplicate found for 107386180 09:53:57 PM
+Checking for duplicate for 107386280 09:53:57 PM
+Duplicate found for 107386280 09:53:57 PM
+Checking for duplicate for 107386179 09:53:57 PM
+Duplicate found for 12546533320 09:53:57 PM
+Checking for duplicate for 12546533323 09:53:57 PM
+Duplicate found for 107386179 09:53:57 PM
+Checking for duplicate for 107386279 09:53:57 PM
+Duplicate found for 107386279 09:53:57 PM
+Checking for duplicate for 107386162 09:53:57 PM
+Duplicate found for 107386162 09:53:57 PM
+Checking for duplicate for 107386262 09:53:57 PM
+Duplicate found for 107386262 09:53:57 PM
+Checking for duplicate for 107386169 09:53:57 PM
+Duplicate found for 12546533323 09:53:57 PM
+Checking for duplicate for 12546533324 09:53:57 PM
+Duplicate found for 107386169 09:53:57 PM
+Checking for duplicate for 107386269 09:53:57 PM
+Duplicate found for 107386269 09:53:57 PM
+Checking for duplicate for 107386157 09:53:57 PM
+Duplicate found for 107386157 09:53:57 PM
+Checking for duplicate for 107386257 09:53:57 PM
+Duplicate found for 12546533324 09:53:57 PM
+Checking for duplicate for 12546533325 09:53:57 PM
+Duplicate found for 107386257 09:53:57 PM
+Checking for duplicate for 107386178 09:53:57 PM
+Duplicate found for 107386178 09:53:57 PM
+Checking for duplicate for 107386278 09:53:57 PM
+Duplicate found for 107386278 09:53:57 PM
+Checking for duplicate for 107386177 09:53:57 PM
+Duplicate found for 107386177 09:53:57 PM
+Checking for duplicate for 107386277 09:53:57 PM
+Duplicate found for 12546533325 09:53:57 PM
+Checking for duplicate for 12546533338 09:53:57 PM
+Duplicate found for 107386277 09:53:57 PM
+Checking for duplicate for 107386167 09:53:57 PM
+Duplicate found for 12546533338 09:53:57 PM
+Checking for duplicate for 12546533552 09:53:57 PM
+Duplicate found for 107386167 09:53:57 PM
+Checking for duplicate for 107386267 09:53:57 PM
+Duplicate found for 107386267 09:53:58 PM
+Checking for duplicate for 107494957 09:53:58 PM
+Duplicate found for 107494957 09:53:58 PM
+Checking for duplicate for 107495057 09:53:58 PM
+Duplicate found for 12546533552 09:53:58 PM
+Checking for duplicate for 12546533550 09:53:58 PM
+Duplicate found for 107495057 09:53:58 PM
+Checking for duplicate for 107498357 09:53:58 PM
+Duplicate found for 107498357 09:53:58 PM
+Checking for duplicate for 1074949143 09:53:58 PM
+Duplicate found for 1074949143 09:53:58 PM
+Checking for duplicate for 1074950143 09:53:58 PM
+Duplicate found for 1074950143 09:53:58 PM
+Checking for duplicate for 1074983143 09:53:58 PM
+Duplicate found for 12546533550 09:53:58 PM
+Checking for duplicate for 12546533551 09:53:58 PM
+Duplicate found for 1074983143 09:53:58 PM
+Checking for duplicate for 107494959 09:53:58 PM
+Duplicate found for 107494959 09:53:58 PM
+Checking for duplicate for 107495059 09:53:58 PM
+Duplicate found for 12546533551 09:53:58 PM
+Checking for duplicate for 12546533553 09:53:58 PM
+Duplicate found for 107495059 09:53:58 PM
+Checking for duplicate for 107498359 09:53:58 PM
+Duplicate found for 107498359 09:53:58 PM
+Checking for duplicate for 107494967 09:53:58 PM
+Duplicate found for 12546533553 09:53:58 PM
+Checking for duplicate for 12546533563 09:53:58 PM
+Duplicate found for 12546533563 09:53:58 PM
+Checking for duplicate for 12546535364 09:53:58 PM
+Duplicate found for 107494967 09:53:58 PM
+Checking for duplicate for 107495067 09:53:58 PM
+Duplicate found for 107495067 09:53:58 PM
+Checking for duplicate for 107498367 09:53:58 PM
+Duplicate found for 12546535364 09:53:58 PM
+Checking for duplicate for 12546535132 09:53:58 PM
+Duplicate found for 107498367 09:53:58 PM
+Checking for duplicate for 107494925 09:53:58 PM
+Duplicate found for 12546535132 09:53:58 PM
+Checking for duplicate for 12546533415 09:53:58 PM
+Duplicate found for 12546533415 09:53:58 PM
+Checking for duplicate for 12546536323 09:53:58 PM
+Duplicate found for 107494925 09:53:58 PM
+Checking for duplicate for 107495025 09:53:58 PM
+Duplicate found for 107495025 09:53:58 PM
+Checking for duplicate for 107498325 09:53:58 PM
+Duplicate found for 12546536323 09:53:58 PM
+Checking for duplicate for 12546536322 09:53:58 PM
+Duplicate found for 107498325 09:53:58 PM
+Checking for duplicate for 107494969 09:53:58 PM
+Duplicate found for 12546536322 09:53:58 PM
+Checking for duplicate for 12547533501 09:53:58 PM
+Duplicate found for 12547533501 09:53:58 PM
+Checking for duplicate for 12547533502 09:53:58 PM
+Duplicate found for 107494969 09:53:58 PM
+Checking for duplicate for 107495069 09:53:58 PM
+Duplicate found for 107495069 09:53:58 PM
+Checking for duplicate for 107498369 09:53:58 PM
+Duplicate found for 12547533502 09:53:58 PM
+Checking for duplicate for 12547533503 09:53:58 PM
+Duplicate found for 107498369 09:53:58 PM
+Checking for duplicate for 107494966 09:53:58 PM
+Duplicate found for 12547533503 09:53:58 PM
+Checking for duplicate for 12547533504 09:53:58 PM
+Duplicate found for 107494966 09:53:58 PM
+Checking for duplicate for 107495066 09:53:58 PM
+Duplicate found for 12547533504 09:53:58 PM
+Checking for duplicate for 12547533505 09:53:58 PM
+Duplicate found for 107495066 09:53:58 PM
+Checking for duplicate for 107498366 09:53:58 PM
+Duplicate found for 12547533505 09:53:58 PM
+Checking for duplicate for 12547533506 09:53:58 PM
+Duplicate found for 107498366 09:53:58 PM
+Checking for duplicate for 107494968 09:53:58 PM
+Duplicate found for 12547533506 09:53:58 PM
+Checking for duplicate for 12547533507 09:53:58 PM
+Duplicate found for 107494968 09:53:59 PM
+Checking for duplicate for 107495068 09:53:59 PM
+Duplicate found for 12547533507 09:53:59 PM
+Checking for duplicate for 12547533508 09:53:59 PM
+Duplicate found for 12547533508 09:53:59 PM
+Checking for duplicate for 12547533509 09:53:59 PM
+Duplicate found for 107495068 09:53:59 PM
+Checking for duplicate for 107498368 09:53:59 PM
+Duplicate found for 107498368 09:53:59 PM
+Checking for duplicate for 107494946 09:53:59 PM
+Duplicate found for 12547533509 09:53:59 PM
+Checking for duplicate for 12547533510 09:53:59 PM
+Duplicate found for 12547533510 09:53:59 PM
+Checking for duplicate for 12547533511 09:53:59 PM
+Duplicate found for 107494946 09:53:59 PM
+Checking for duplicate for 107495046 09:53:59 PM
+Duplicate found for 107495046 09:53:59 PM
+Checking for duplicate for 107498346 09:53:59 PM
+Duplicate found for 12547533511 09:53:59 PM
+Checking for duplicate for 12547533512 09:53:59 PM
+Duplicate found for 107498346 09:53:59 PM
+Checking for duplicate for 107566279 09:53:59 PM
+Duplicate found for 12547533512 09:53:59 PM
+Checking for duplicate for 12547533513 09:53:59 PM
+Duplicate found for 107566279 09:53:59 PM
+Checking for duplicate for 107566262 09:53:59 PM
+Duplicate found for 12547533513 09:53:59 PM
+Checking for duplicate for 12547533514 09:53:59 PM
+Duplicate found for 107566262 09:53:59 PM
+Checking for duplicate for 107566269 09:53:59 PM
+Duplicate found for 12547533514 09:53:59 PM
+Checking for duplicate for 12547533515 09:53:59 PM
+Duplicate found for 12547533515 09:53:59 PM
+Checking for duplicate for 12547533516 09:53:59 PM
+Duplicate found for 107566269 09:53:59 PM
+Checking for duplicate for 107566257 09:53:59 PM
+Duplicate found for 12547533516 09:53:59 PM
+Checking for duplicate for 12547533517 09:53:59 PM
+Duplicate found for 107566257 09:53:59 PM
+Checking for duplicate for 107566278 09:53:59 PM
+Duplicate found for 107566278 09:53:59 PM
+Checking for duplicate for 107566277 09:53:59 PM
+Duplicate found for 12547533517 09:53:59 PM
+Checking for duplicate for 12547533518 09:53:59 PM
+Duplicate found for 107566277 09:53:59 PM
+Checking for duplicate for 107566267 09:53:59 PM
+Duplicate found for 12547533518 09:53:59 PM
+Checking for duplicate for 12547533519 09:53:59 PM
+Duplicate found for 107566267 09:53:59 PM
+Checking for duplicate for 107566280 09:53:59 PM
+Duplicate found for 12547533519 09:53:59 PM
+Checking for duplicate for 12547533520 09:53:59 PM
+Duplicate found for 107566280 09:53:59 PM
+Checking for duplicate for 107564557 09:53:59 PM
+Duplicate found for 12547533520 09:53:59 PM
+Checking for duplicate for 12547533522 09:53:59 PM
+Duplicate found for 107564557 09:53:59 PM
+Checking for duplicate for 107564562 09:53:59 PM
+Duplicate found for 12547533522 09:53:59 PM
+Checking for duplicate for 12547533523 09:53:59 PM
+Duplicate found for 107564562 09:53:59 PM
+Checking for duplicate for 107564567 09:53:59 PM
+Duplicate found for 12547533523 09:53:59 PM
+Checking for duplicate for 12547533524 09:53:59 PM
+Duplicate found for 107564567 09:53:59 PM
+Checking for duplicate for 107564569 09:53:59 PM
+Duplicate found for 12547533524 09:53:59 PM
+Checking for duplicate for 12547533525 09:53:59 PM
+Duplicate found for 107564569 09:53:59 PM
+Checking for duplicate for 107564577 09:53:59 PM
+Duplicate found for 12547533525 09:53:59 PM
+Checking for duplicate for 1254833823531 09:53:59 PM
+Duplicate found for 107564577 09:53:59 PM
+Checking for duplicate for 107564578 09:53:59 PM
+Duplicate found for 1254833823531 09:53:59 PM
+Checking for duplicate for 1254833823532 09:53:59 PM
+Duplicate found for 107564578 09:53:59 PM
+Checking for duplicate for 107564579 09:53:59 PM
+Duplicate found for 1254833823532 09:53:59 PM
+Checking for duplicate for 1254833823533 09:53:59 PM
+Duplicate found for 107564579 09:54:00 PM
+Checking for duplicate for 107564580 09:54:00 PM
+Duplicate found for 1254833823533 09:54:00 PM
+Checking for duplicate for 1254833823534 09:54:00 PM
+Duplicate found for 107564580 09:54:00 PM
+Checking for duplicate for 108320025 09:54:00 PM
+Duplicate found for 1254833823534 09:54:00 PM
+Checking for duplicate for 1254833823535 09:54:00 PM
+Duplicate found for 108320025 09:54:00 PM
+Checking for duplicate for 108320625 09:54:00 PM
+Duplicate found for 108320625 09:54:00 PM
+Checking for duplicate for 108320725 09:54:00 PM
+Duplicate found for 108320725 09:54:00 PM
+Checking for duplicate for 108321125 09:54:00 PM
+Duplicate found for 108321125 09:54:00 PM
+Checking for duplicate for 108325225 09:54:00 PM
+Duplicate found for 108325225 09:54:00 PM
+Checking for duplicate for 10832825 09:54:00 PM
+Duplicate found for 1254833823535 09:54:00 PM
+Checking for duplicate for 1254833823536 09:54:00 PM
+Duplicate found for 10832825 09:54:00 PM
+Checking for duplicate for 108320825 09:54:00 PM
+Duplicate found for 1254833823536 09:54:00 PM
+Checking for duplicate for 1254833823537 09:54:00 PM
+Duplicate found for 108320825 09:54:00 PM
+Checking for duplicate for 10832925 09:54:00 PM
+Duplicate found for 1254833823537 09:54:00 PM
+Checking for duplicate for 1254833823538 09:54:00 PM
+Duplicate found for 10832925 09:54:00 PM
+Checking for duplicate for 108321025 09:54:00 PM
+Duplicate found for 1254833823538 09:54:00 PM
+Checking for duplicate for 1254833823539 09:54:00 PM
+Duplicate found for 108321025 09:54:00 PM
+Checking for duplicate for 1083221925 09:54:00 PM
+Duplicate found for 1254833823539 09:54:00 PM
+Checking for duplicate for 1254833823549 09:54:00 PM
+Duplicate found for 1083221925 09:54:00 PM
+Checking for duplicate for 108350725 09:54:00 PM
+Duplicate found for 1254833823549 09:54:00 PM
+Checking for duplicate for 1254963453611 09:54:00 PM
+Duplicate found for 1254963453611 09:54:00 PM
+Checking for duplicate for 1254963453612 09:54:00 PM
+Duplicate found for 108350725 09:54:00 PM
+Checking for duplicate for 108351125 09:54:00 PM
+Duplicate found for 108351125 09:54:00 PM
+Checking for duplicate for 10835825 09:54:00 PM
+Duplicate found for 1254963453612 09:54:00 PM
+Checking for duplicate for 1254963453613 09:54:00 PM
+Duplicate found for 10835825 09:54:00 PM
+Checking for duplicate for 10835925 09:54:00 PM
+Duplicate found for 1254963453613 09:54:00 PM
+Checking for duplicate for 1254963453614 09:54:00 PM
+Duplicate found for 10835925 09:54:00 PM
+Checking for duplicate for 108350825 09:54:00 PM
+Duplicate found for 1254963453614 09:54:00 PM
+Checking for duplicate for 1254963453615 09:54:00 PM
+Duplicate found for 108350825 09:54:00 PM
+Checking for duplicate for 108351025 09:54:00 PM
+Duplicate found for 1254963453615 09:54:00 PM
+Checking for duplicate for 1254963453616 09:54:00 PM
+Duplicate found for 1254963453616 09:54:00 PM
+Checking for duplicate for 1254963453617 09:54:00 PM
+Duplicate found for 108351025 09:54:00 PM
+Checking for duplicate for 108355225 09:54:00 PM
+Duplicate found for 1254963453617 09:54:00 PM
+Checking for duplicate for 1254963453618 09:54:00 PM
+Duplicate found for 108355225 09:54:00 PM
+Checking for duplicate for 108350025 09:54:00 PM
+Duplicate found for 108350025 09:54:00 PM
+Checking for duplicate for 108350625 09:54:00 PM
+Duplicate found for 1254963453618 09:54:00 PM
+Checking for duplicate for 1254963453619 09:54:00 PM
+Duplicate found for 1254963453619 09:54:00 PM
+Checking for duplicate for 1254963453621 09:54:00 PM
+Duplicate found for 1254963453621 09:54:01 PM
+Checking for duplicate for 1254963453622 09:54:01 PM
+Duplicate found for 1254963453622 09:54:01 PM
+Checking for duplicate for 1254963453626 09:54:01 PM
+Duplicate found for 1254963453626 09:54:01 PM
+Checking for duplicate for 1254963453627 09:54:01 PM
+Duplicate found for 1254963453627 09:54:01 PM
+Checking for duplicate for 1254963453628 09:54:01 PM
+Duplicate found for 1254963453628 09:54:01 PM
+Checking for duplicate for 1254963453620 09:54:01 PM
+Duplicate found for 108350625 09:54:01 PM
+Checking for duplicate for 1083521925 09:54:01 PM
+Duplicate found for 1083521925 09:54:01 PM
+Checking for duplicate for 108361025 09:54:01 PM
+Duplicate found for 1254963453620 09:54:01 PM
+Checking for duplicate for 1265656433567 09:54:01 PM
+Duplicate found for 1265656433567 09:54:01 PM
+Checking for duplicate for 1265656432625 09:54:01 PM
+Duplicate found for 108361025 09:54:01 PM
+Checking for duplicate for 108361125 09:54:01 PM
+Duplicate found for 108361125 09:54:01 PM
+Checking for duplicate for 10836925 09:54:01 PM
+Duplicate found for 1265656432625 09:54:01 PM
+Checking for duplicate for 1265656432626 09:54:01 PM
+Duplicate found for 10836925 09:54:01 PM
+Checking for duplicate for 108360825 09:54:01 PM
+Duplicate found for 1265656432626 09:54:01 PM
+Checking for duplicate for 1265656432627 09:54:01 PM
+Duplicate found for 1265656432627 09:54:01 PM
+Checking for duplicate for 1265656432628 09:54:01 PM
+Duplicate found for 108360825 09:54:01 PM
+Checking for duplicate for 10836825 09:54:01 PM
+Duplicate found for 10836825 09:54:01 PM
+Checking for duplicate for 108365225 09:54:01 PM
+Duplicate found for 108365225 09:54:01 PM
+Checking for duplicate for 108360025 09:54:01 PM
+Duplicate found for 1265656432628 09:54:01 PM
+Checking for duplicate for 1265656432629 09:54:01 PM
+Duplicate found for 1265656432629 09:54:01 PM
+Checking for duplicate for 1265656432630 09:54:01 PM
+Duplicate found for 108360025 09:54:01 PM
+Checking for duplicate for 10836002 09:54:01 PM
+Duplicate found for 1265656432630 09:54:01 PM
+Checking for duplicate for 1265726333567 09:54:01 PM
+Duplicate found for 10836002 09:54:01 PM
+Checking for duplicate for 10836082 09:54:01 PM
+Duplicate found for 10836082 09:54:01 PM
+Checking for duplicate for 10836102 09:54:01 PM
+Duplicate found for 1265726333567 09:54:01 PM
+Checking for duplicate for 1265726332626 09:54:01 PM
+Duplicate found for 10836102 09:54:01 PM
+Checking for duplicate for 10836112 09:54:01 PM
+Duplicate found for 1265726332626 09:54:01 PM
+Checking for duplicate for 1265726332631 09:54:01 PM
+Duplicate found for 1265726332631 09:54:01 PM
+Checking for duplicate for 1265726332632 09:54:01 PM
+Duplicate found for 10836112 09:54:01 PM
+Checking for duplicate for 10836522 09:54:01 PM
+Duplicate found for 1265726332632 09:54:01 PM
+Checking for duplicate for 129614825 09:54:01 PM
+Duplicate found for 10836522 09:54:01 PM
+Checking for duplicate for 1083682 09:54:01 PM
+Duplicate found for 129614825 09:54:01 PM
+Checking for duplicate for 129614925 09:54:01 PM
+Duplicate found for 1083682 09:54:01 PM
+Checking for duplicate for 1083692 09:54:01 PM
+Duplicate found for 129614925 09:54:01 PM
+Checking for duplicate for 129624646 09:54:01 PM
+Duplicate found for 1083692 09:54:01 PM
+Checking for duplicate for 1086511259 09:54:01 PM
+Duplicate found for 129624646 09:54:01 PM
+Checking for duplicate for 129624846 09:54:01 PM
+Duplicate found for 1086511259 09:54:01 PM
+Checking for duplicate for 108654259 09:54:01 PM
+Duplicate found for 108654259 09:54:02 PM
+Checking for duplicate for 109138864 09:54:02 PM
+Duplicate found for 129624846 09:54:02 PM
+Checking for duplicate for 129624946 09:54:02 PM
+Duplicate found for 129624946 09:54:02 PM
+Checking for duplicate for 129625046 09:54:02 PM
+Duplicate found for 109138864 09:54:02 PM
+Checking for duplicate for 109138867 09:54:02 PM
+Duplicate found for 109138867 09:54:02 PM
+Checking for duplicate for 109138846 09:54:02 PM
+Duplicate found for 129625046 09:54:02 PM
+Checking for duplicate for 129634686 09:54:02 PM
+Duplicate found for 129634686 09:54:02 PM
+Checking for duplicate for 129634786 09:54:02 PM
+Duplicate found for 109138846 09:54:02 PM
+Checking for duplicate for 109138844 09:54:02 PM
+Duplicate found for 109138844 09:54:02 PM
+Checking for duplicate for 109134944 09:54:02 PM
+Duplicate found for 129634786 09:54:02 PM
+Checking for duplicate for 129634886 09:54:02 PM
+Duplicate found for 129634886 09:54:02 PM
+Checking for duplicate for 129638986 09:54:02 PM
+Duplicate found for 109134944 09:54:02 PM
+Checking for duplicate for 109134946 09:54:02 PM
+Duplicate found for 129638986 09:54:02 PM
+Checking for duplicate for 129644686 09:54:02 PM
+Duplicate found for 109134946 09:54:02 PM
+Checking for duplicate for 109134964 09:54:02 PM
+Duplicate found for 129644686 09:54:02 PM
+Checking for duplicate for 129644786 09:54:02 PM
+Duplicate found for 109134964 09:54:02 PM
+Checking for duplicate for 109134967 09:54:02 PM
+Duplicate found for 129644786 09:54:02 PM
+Checking for duplicate for 129644886 09:54:02 PM
+Duplicate found for 109134967 09:54:02 PM
+Checking for duplicate for 109134925 09:54:02 PM
+Duplicate found for 109134925 09:54:02 PM
+Checking for duplicate for 109138825 09:54:02 PM
+Duplicate found for 129644886 09:54:02 PM
+Checking for duplicate for 129648986 09:54:02 PM
+Duplicate found for 129648986 09:54:02 PM
+Checking for duplicate for 1296725339 09:54:02 PM
+Duplicate found for 109138825 09:54:02 PM
+Checking for duplicate for 109134970 09:54:02 PM
+Duplicate found for 1296725339 09:54:02 PM
+Checking for duplicate for 12967554639 09:54:02 PM
+Duplicate found for 109134970 09:54:02 PM
+Checking for duplicate for 109138870 09:54:02 PM
+Duplicate found for 12967554639 09:54:02 PM
+Checking for duplicate for 129672538976 09:54:02 PM
+Duplicate found for 109138870 09:54:02 PM
+Checking for duplicate for 109165371 09:54:02 PM
+Duplicate found for 109165371 09:54:02 PM
+Checking for duplicate for 1091653306 09:54:02 PM
+Duplicate found for 129672538976 09:54:02 PM
+Checking for duplicate for 1296755468976 09:54:02 PM
+Duplicate found for 1296755468976 09:54:02 PM
+Checking for duplicate for 130206ZZZ 09:54:02 PM
+Duplicate found for 1091653306 09:54:02 PM
+Checking for duplicate for 1091653239 09:54:02 PM
+Duplicate found for 1091653239 09:54:02 PM
+Checking for duplicate for 1091653135 09:54:02 PM
+Duplicate found for 130206ZZZ 09:54:02 PM
+Checking for duplicate for 130205546ZZZ 09:54:02 PM
+Duplicate found for 130205546ZZZ 09:54:02 PM
+Checking for duplicate for 1302055468976 09:54:02 PM
+Duplicate found for 1091653135 09:54:02 PM
+Checking for duplicate for 1091653312 09:54:02 PM
+Duplicate found for 1091653312 09:54:02 PM
+Checking for duplicate for 1091653313 09:54:02 PM
+Duplicate found for 1091653313 09:54:03 PM
+Checking for duplicate for 1091653316 09:54:03 PM
+Duplicate found for 1302055468976 09:54:03 PM
+Checking for duplicate for 1302068976 09:54:03 PM
+Duplicate found for 1302068976 09:54:03 PM
+Checking for duplicate for 130216ZZZ 09:54:03 PM
+Duplicate found for 1091653316 09:54:03 PM
+Checking for duplicate for 1091653315 09:54:03 PM
+Duplicate found for 130216ZZZ 09:54:03 PM
+Checking for duplicate for 130215546ZZZ 09:54:03 PM
+Duplicate found for 130215546ZZZ 09:54:03 PM
+Checking for duplicate for 1302155468976 09:54:03 PM
+Duplicate found for 1302155468976 09:54:03 PM
+Checking for duplicate for 1302168976 09:54:03 PM
+Duplicate found for 1091653315 09:54:03 PM
+Checking for duplicate for 1091653318 09:54:03 PM
+Duplicate found for 1302168976 09:54:03 PM
+Checking for duplicate for 130226ZZZ 09:54:03 PM
+Duplicate found for 1091653318 09:54:03 PM
+Checking for duplicate for 1091653319 09:54:03 PM
+Duplicate found for 1091653319 09:54:03 PM
+Checking for duplicate for 1091653320 09:54:03 PM
+Duplicate found for 130226ZZZ 09:54:03 PM
+Checking for duplicate for 130225546ZZZ 09:54:03 PM
+Duplicate found for 1091653320 09:54:03 PM
+Checking for duplicate for 1091653321 09:54:03 PM
+Duplicate found for 130225546ZZZ 09:54:03 PM
+Checking for duplicate for 1302255468976 09:54:03 PM
+Duplicate found for 1091653321 09:54:03 PM
+Checking for duplicate for 1091653322 09:54:03 PM
+Duplicate found for 1302255468976 09:54:03 PM
+Checking for duplicate for 1302268976 09:54:03 PM
+Duplicate found for 1091653322 09:54:03 PM
+Checking for duplicate for 1091653323 09:54:03 PM
+Duplicate found for 1302268976 09:54:03 PM
+Checking for duplicate for 130236ZZZ 09:54:03 PM
+Duplicate found for 130236ZZZ 09:54:03 PM
+Checking for duplicate for 130235546ZZZ 09:54:03 PM
+Duplicate found for 1091653323 09:54:03 PM
+Checking for duplicate for 10916531496 09:54:03 PM
+Duplicate found for 10916531496 09:54:03 PM
+Checking for duplicate for 1091653317 09:54:03 PM
+Duplicate found for 130235546ZZZ 09:54:03 PM
+Checking for duplicate for 1302355468976 09:54:03 PM
+Duplicate found for 1091653317 09:54:03 PM
+Checking for duplicate for 10916531458 09:54:03 PM
+Duplicate found for 10916531458 09:54:03 PM
+Checking for duplicate for 1091653345 09:54:03 PM
+Duplicate found for 1091653345 09:54:03 PM
+Checking for duplicate for 1091653286 09:54:03 PM
+Duplicate found for 1302355468976 09:54:03 PM
+Checking for duplicate for 1302368976 09:54:03 PM
+Duplicate found for 1091653286 09:54:04 PM
+Checking for duplicate for 1091653346 09:54:04 PM
+Duplicate found for 1091653346 09:54:04 PM
+Checking for duplicate for 10916531507 09:54:04 PM
+Duplicate found for 10916531507 09:54:04 PM
+Checking for duplicate for 10916531509 09:54:04 PM
+Duplicate found for 10916531509 09:54:04 PM
+Checking for duplicate for 10916531508 09:54:04 PM
+Duplicate found for 10916531508 09:54:04 PM
+Checking for duplicate for 10916531510 09:54:04 PM
+Duplicate found for 10916531510 09:54:04 PM
+Checking for duplicate for 10916531511 09:54:04 PM
+Duplicate found for 10916531511 09:54:04 PM
+Checking for duplicate for 10916531512 09:54:04 PM
+Duplicate found for 10916531512 09:54:04 PM
+Checking for duplicate for 10916531513 09:54:04 PM
+Duplicate found for 10916531513 09:54:04 PM
+Checking for duplicate for 10916531514 09:54:04 PM
+Duplicate found for 1302368976 09:54:04 PM
+Checking for duplicate for 130246ZZZ 09:54:04 PM
+Duplicate found for 130246ZZZ 09:54:04 PM
+Checking for duplicate for 130245546ZZZ 09:54:04 PM
+Duplicate found for 130245546ZZZ 09:54:04 PM
+Checking for duplicate for 1302455468976 09:54:04 PM
+Duplicate found for 1302455468976 09:54:04 PM
+Checking for duplicate for 1302468976 09:54:04 PM
+Duplicate found for 1302468976 09:54:04 PM
+Checking for duplicate for 130256ZZZ 09:54:04 PM
+Duplicate found for 130256ZZZ 09:54:04 PM
+Checking for duplicate for 130266ZZZ 09:54:04 PM
+Duplicate found for 130266ZZZ 09:54:04 PM
+Checking for duplicate for 130276ZZZ 09:54:04 PM
+Duplicate found for 130276ZZZ 09:54:04 PM
+Checking for duplicate for 130286ZZZ 09:54:04 PM
+Duplicate found for 130286ZZZ 09:54:04 PM
+Checking for duplicate for 130285546ZZZ 09:54:04 PM
+Duplicate found for 130285546ZZZ 09:54:04 PM
+Checking for duplicate for 1302855468976 09:54:04 PM
+Duplicate found for 10916531514 09:54:04 PM
+Checking for duplicate for 10916531515 09:54:04 PM
+Duplicate found for 1302855468976 09:54:04 PM
+Checking for duplicate for 1302868976 09:54:04 PM
+Duplicate found for 10916531515 09:54:04 PM
+Checking for duplicate for 10916531497 09:54:04 PM
+Duplicate found for 1302868976 09:54:05 PM
+Checking for duplicate for 130296ZZZ 09:54:05 PM
+Duplicate found for 10916531497 09:54:05 PM
+Checking for duplicate for 10916531452 09:54:05 PM
+Duplicate found for 130296ZZZ 09:54:05 PM
+Checking for duplicate for 130295546ZZZ 09:54:05 PM
+Duplicate found for 10916531452 09:54:05 PM
+Checking for duplicate for 10916531453 09:54:05 PM
+Duplicate found for 130295546ZZZ 09:54:05 PM
+Checking for duplicate for 1302955468976 09:54:05 PM
+Duplicate found for 1302955468976 09:54:05 PM
+Checking for duplicate for 1302968976 09:54:05 PM
+Duplicate found for 10916531453 09:54:05 PM
+Checking for duplicate for 10916531454 09:54:05 PM
+Duplicate found for 1302968976 09:54:05 PM
+Checking for duplicate for 1317763455544 09:54:05 PM
+Duplicate found for 10916531454 09:54:05 PM
+Checking for duplicate for 10916531455 09:54:05 PM
+Duplicate found for 1317763455544 09:54:05 PM
+Checking for duplicate for 1317763455543 09:54:05 PM
+Duplicate found for 10916531455 09:54:05 PM
+Checking for duplicate for 10916531456 09:54:05 PM
+Duplicate found for 1317763455543 09:54:05 PM
+Checking for duplicate for 1317763455545 09:54:05 PM
+Duplicate found for 10916531456 09:54:05 PM
+Checking for duplicate for 10916531459 09:54:05 PM
+Duplicate found for 10916531459 09:54:05 PM
+Checking for duplicate for 10916531460 09:54:05 PM
+Duplicate found for 1317763455545 09:54:05 PM
+Checking for duplicate for 1317763455546 09:54:05 PM
+Duplicate found for 1317763455546 09:54:05 PM
+Checking for duplicate for 1317763455547 09:54:05 PM
+Duplicate found for 10916531460 09:54:05 PM
+Checking for duplicate for 10916531463 09:54:05 PM
+Duplicate found for 10916531463 09:54:05 PM
+Checking for duplicate for 10919531246 09:54:05 PM
+Duplicate found for 1317763455547 09:54:05 PM
+Checking for duplicate for 1317763455548 09:54:05 PM
+Duplicate found for 1317763455548 09:54:05 PM
+Checking for duplicate for 1317763455549 09:54:05 PM
+Duplicate found for 1317763455549 09:54:05 PM
+Checking for duplicate for 1317763455550 09:54:05 PM
+Product sale_start_date updated for DB ID:424 09:54:05 PM
+Successful update of Sale start date - SKU:10919531246 09:54:05 PM
+Product sale_end_date updated for DB ID:424 09:54:05 PM
+Successful update of Sale end date - SKU:10919531246 09:54:05 PM
+Duplicate found for 10919531246 09:54:05 PM
+Checking for duplicate for 10919531247 09:54:05 PM
+Duplicate found for 1317763455550 09:54:05 PM
+Checking for duplicate for 1317763455551 09:54:05 PM
+Product sale_start_date updated for DB ID:425 09:54:05 PM
+Successful update of Sale start date - SKU:10919531247 09:54:05 PM
+Product sale_end_date updated for DB ID:425 09:54:05 PM
+Successful update of Sale end date - SKU:10919531247 09:54:05 PM
+Duplicate found for 10919531247 09:54:05 PM
+Checking for duplicate for 10919531248 09:54:05 PM
+Duplicate found for 1317763455551 09:54:06 PM
+Checking for duplicate for 1317763455552 09:54:06 PM
+Product sale_start_date updated for DB ID:426 09:54:06 PM
+Successful update of Sale start date - SKU:10919531248 09:54:06 PM
+Product sale_end_date updated for DB ID:426 09:54:06 PM
+Successful update of Sale end date - SKU:10919531248 09:54:06 PM
+Duplicate found for 10919531248 09:54:06 PM
+Checking for duplicate for 10919531253 09:54:06 PM
+Duplicate found for 1317763455552 09:54:06 PM
+Checking for duplicate for 1317763455553 09:54:06 PM
+Duplicate found for 1317763455553 09:54:06 PM
+Checking for duplicate for 1317763455554 09:54:06 PM
+Product sale_start_date updated for DB ID:428 09:54:06 PM
+Successful update of Sale start date - SKU:10919531253 09:54:06 PM
+Product sale_end_date updated for DB ID:428 09:54:06 PM
+Successful update of Sale end date - SKU:10919531253 09:54:06 PM
+Duplicate found for 10919531253 09:54:06 PM
+Checking for duplicate for 10919531254 09:54:06 PM
+Duplicate found for 1317763455554 09:54:06 PM
+Checking for duplicate for 13178536132 09:54:06 PM
+Product sale_start_date updated for DB ID:429 09:54:06 PM
+Successful update of Sale start date - SKU:10919531254 09:54:06 PM
+Product sale_end_date updated for DB ID:429 09:54:06 PM
+Successful update of Sale end date - SKU:10919531254 09:54:06 PM
+Duplicate found for 10919531254 09:54:06 PM
+Checking for duplicate for 10919531255 09:54:06 PM
+Duplicate found for 13178536132 09:54:06 PM
+Checking for duplicate for 13178536131 09:54:06 PM
+Duplicate found for 13178536131 09:54:06 PM
+Checking for duplicate for 13178536130 09:54:06 PM
+Product sale_start_date updated for DB ID:430 09:54:06 PM
+Successful update of Sale start date - SKU:10919531255 09:54:06 PM
+Product sale_end_date updated for DB ID:430 09:54:06 PM
+Successful update of Sale end date - SKU:10919531255 09:54:06 PM
+Duplicate found for 10919531255 09:54:06 PM
+Checking for duplicate for 10919531258 09:54:06 PM
+Duplicate found for 13178536130 09:54:06 PM
+Checking for duplicate for 13178536133 09:54:06 PM
+Product sale_start_date updated for DB ID:431 09:54:06 PM
+Successful update of Sale start date - SKU:10919531258 09:54:06 PM
+Product sale_end_date updated for DB ID:431 09:54:06 PM
+Successful update of Sale end date - SKU:10919531258 09:54:06 PM
+Duplicate found for 10919531258 09:54:06 PM
+Checking for duplicate for 10919531257 09:54:06 PM
+Duplicate found for 13178536133 09:54:06 PM
+Checking for duplicate for 13178536134 09:54:06 PM
+Product sale_start_date updated for DB ID:432 09:54:06 PM
+Successful update of Sale start date - SKU:10919531257 09:54:06 PM
+Product sale_end_date updated for DB ID:432 09:54:06 PM
+Successful update of Sale end date - SKU:10919531257 09:54:06 PM
+Duplicate found for 10919531257 09:54:06 PM
+Checking for duplicate for 1092153354 09:54:06 PM
+Duplicate found for 13178536134 09:54:06 PM
+Checking for duplicate for 13178536135 09:54:06 PM
+Duplicate found for 1092153354 09:54:06 PM
+Checking for duplicate for 1092153355 09:54:06 PM
+Duplicate found for 13178536135 09:54:06 PM
+Checking for duplicate for 13178536136 09:54:06 PM
+Duplicate found for 13178536136 09:54:06 PM
+Checking for duplicate for 13178536137 09:54:06 PM
+Duplicate found for 1092153355 09:54:06 PM
+Checking for duplicate for 1092153356 09:54:06 PM
+Duplicate found for 1092153356 09:54:06 PM
+Checking for duplicate for 1092153357 09:54:06 PM
+Duplicate found for 1092153357 09:54:06 PM
+Checking for duplicate for 1092153358 09:54:06 PM
+Duplicate found for 13178536137 09:54:07 PM
+Checking for duplicate for 13178536138 09:54:07 PM
+Duplicate found for 1092153358 09:54:07 PM
+Checking for duplicate for 1092153359 09:54:07 PM
+Duplicate found for 13178536138 09:54:07 PM
+Checking for duplicate for 13178536139 09:54:07 PM
+Duplicate found for 1092153359 09:54:07 PM
+Checking for duplicate for 1092153360 09:54:07 PM
+Duplicate found for 13178536139 09:54:07 PM
+Checking for duplicate for 13178536140 09:54:07 PM
+Duplicate found for 1092153360 09:54:07 PM
+Checking for duplicate for 1092153361 09:54:07 PM
+Duplicate found for 13178536140 09:54:07 PM
+Checking for duplicate for 13178536141 09:54:07 PM
+Duplicate found for 1092153361 09:54:07 PM
+Checking for duplicate for 1092153362 09:54:07 PM
+Duplicate found for 13178536141 09:54:07 PM
+Checking for duplicate for 13178536142 09:54:07 PM
+Duplicate found for 1092153362 09:54:07 PM
+Checking for duplicate for 1092153367 09:54:07 PM
+Duplicate found for 13178536142 09:54:07 PM
+Checking for duplicate for 13178536143 09:54:07 PM
+Duplicate found for 1092153367 09:54:07 PM
+Checking for duplicate for 1092153852 09:54:07 PM
+Duplicate found for 13178536143 09:54:07 PM
+Checking for duplicate for 1317964556 09:54:07 PM
+Duplicate found for 1092153852 09:54:07 PM
+Checking for duplicate for 1092153364 09:54:07 PM
+Duplicate found for 1317964556 09:54:07 PM
+Checking for duplicate for 1317964555 09:54:07 PM
+Duplicate found for 1092153364 09:54:07 PM
+Checking for duplicate for 10921531495 09:54:07 PM
+Duplicate found for 10921531495 09:54:07 PM
+Checking for duplicate for 10921531498 09:54:07 PM
+Duplicate found for 1317964555 09:54:07 PM
+Checking for duplicate for 1317964554 09:54:07 PM
+Duplicate found for 10921531498 09:54:07 PM
+Checking for duplicate for 10921536395 09:54:07 PM
+Duplicate found for 1317964554 09:54:07 PM
+Checking for duplicate for 1317964553 09:54:07 PM
+Duplicate found for 1317964553 09:54:07 PM
+Checking for duplicate for 1317964552 09:54:07 PM
+Duplicate found for 10921536395 09:54:07 PM
+Checking for duplicate for 10921531950 09:54:07 PM
+Duplicate found for 10921531950 09:54:07 PM
+Checking for duplicate for 10921531951 09:54:07 PM
+Duplicate found for 1317964552 09:54:07 PM
+Checking for duplicate for 1317964551 09:54:07 PM
+Duplicate found for 1317964551 09:54:08 PM
+Import Complete 09:54:08 PM
+Script took 196.57317614555 seconds to complete. 09:54:08 PM
+Duplicate found for 10921531951 09:54:08 PM
+Checking for duplicate for 10924130781 09:54:08 PM
+Duplicate found for 10924130781 09:54:08 PM
+Checking for duplicate for 10924130805 09:54:08 PM
+Duplicate found for 10924130805 09:54:08 PM
+Checking for duplicate for 10924130806 09:54:08 PM
+Duplicate found for 10924130806 09:54:08 PM
+Checking for duplicate for 10924130807 09:54:08 PM
+Duplicate found for 10924130807 09:54:08 PM
+Checking for duplicate for 109241303252 09:54:08 PM
+Duplicate found for 109241303252 09:54:08 PM
+Checking for duplicate for 109241303251 09:54:08 PM
+Duplicate found for 109241303251 09:54:08 PM
+Checking for duplicate for 109241303253 09:54:08 PM
+Duplicate found for 109241303253 09:54:08 PM
+Checking for duplicate for 109241303254 09:54:08 PM
+Duplicate found for 109241303254 09:54:08 PM
+Checking for duplicate for 109241303255 09:54:08 PM
+Duplicate found for 109241303255 09:54:08 PM
+Checking for duplicate for 109241303521 09:54:08 PM
+Duplicate found for 109241303521 09:54:08 PM
+Checking for duplicate for 1092553384 09:54:08 PM
+Duplicate found for 1092553384 09:54:08 PM
+Checking for duplicate for 1092553385 09:54:08 PM
+Duplicate found for 1092553385 09:54:08 PM
+Checking for duplicate for 1092553989 09:54:08 PM
+Duplicate found for 1092553989 09:54:09 PM
+Checking for duplicate for 1092553995 09:54:09 PM
+Duplicate found for 1092553995 09:54:09 PM
+Checking for duplicate for 1092553996 09:54:09 PM
+Duplicate found for 1092553996 09:54:09 PM
+Checking for duplicate for 1092553990 09:54:09 PM
+Duplicate found for 1092553990 09:54:09 PM
+Checking for duplicate for 1092553991 09:54:09 PM
+Duplicate found for 1092553991 09:54:09 PM
+Checking for duplicate for 1092553992 09:54:09 PM
+Duplicate found for 1092553992 09:54:09 PM
+Checking for duplicate for 1092553997 09:54:09 PM
+Duplicate found for 1092553997 09:54:09 PM
+Checking for duplicate for 1092553993 09:54:09 PM
+Duplicate found for 1092553993 09:54:09 PM
+Checking for duplicate for 1092553994 09:54:09 PM
+Duplicate found for 1092553994 09:54:09 PM
+Checking for duplicate for 1092553998 09:54:09 PM
+Duplicate found for 1092553998 09:54:09 PM
+Checking for duplicate for 1092553999 09:54:09 PM
+Duplicate found for 1092553999 09:54:09 PM
+Checking for duplicate for 10925531000 09:54:09 PM
+Duplicate found for 10925531000 09:54:09 PM
+Checking for duplicate for 10925531001 09:54:09 PM
+Duplicate found for 10925531001 09:54:09 PM
+Checking for duplicate for 10925531002 09:54:09 PM
+Duplicate found for 10925531002 09:54:10 PM
+Checking for duplicate for 10925531003 09:54:10 PM
+Duplicate found for 10925531003 09:54:10 PM
+Checking for duplicate for 10925531004 09:54:10 PM
+Duplicate found for 10925531004 09:54:10 PM
+Checking for duplicate for 10925531005 09:54:10 PM
+Duplicate found for 10925531005 09:54:10 PM
+Checking for duplicate for 10925531006 09:54:10 PM
+Duplicate found for 10925531006 09:54:10 PM
+Checking for duplicate for 1092553378 09:54:10 PM
+Duplicate found for 1092553378 09:54:10 PM
+Checking for duplicate for 10926130406 09:54:10 PM
+Duplicate found for 10926130406 09:54:10 PM
+Checking for duplicate for 10926130407 09:54:10 PM
+Duplicate found for 10926130407 09:54:10 PM
+Checking for duplicate for 10926130408 09:54:10 PM
+Duplicate found for 10926130408 09:54:10 PM
+Checking for duplicate for 10926130409 09:54:10 PM
+Duplicate found for 10926130409 09:54:10 PM
+Checking for duplicate for 10926130411 09:54:10 PM

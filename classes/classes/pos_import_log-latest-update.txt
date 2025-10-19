@@ -1,0 +1,383 @@
+Import Started.. 01:29:43 PM
+0J12 is variable, updating parent product with ID:176707 01:29:48 PM
+Updating variable product parent.. 01:29:48 PM
+Variables all set, posting to endpoint.. 01:29:49 PM
+Variable product parent updated.. 01:29:50 PM
+0J1234WHT variation exists, updating variation.. 01:29:50 PM
+176708 id found.. 01:29:50 PM
+0J1234WHT variation update begin.. 01:29:50 PM
+Variation attributes all set.. 01:29:50 PM
+0J1234WHT variation updated.. 01:29:51 PM
+0J1236WHT variation exists, updating variation.. 01:29:51 PM
+176709 id found.. 01:29:51 PM
+0J1236WHT variation update begin.. 01:29:51 PM
+Variation attributes all set.. 01:29:51 PM
+0J1236WHT variation updated.. 01:29:52 PM
+0J1238WHT variation exists, updating variation.. 01:29:52 PM
+176710 id found.. 01:29:52 PM
+0J1238WHT variation update begin.. 01:29:52 PM
+Variation attributes all set.. 01:29:52 PM
+0J1238WHT variation updated.. 01:29:52 PM
+0J1240WHT variation exists, updating variation.. 01:29:52 PM
+176711 id found.. 01:29:52 PM
+0J1240WHT variation update begin.. 01:29:52 PM
+Variation attributes all set.. 01:29:52 PM
+0J1240WHT variation updated.. 01:29:53 PM
+0J1242WHT variation exists, updating variation.. 01:29:53 PM
+176712 id found.. 01:29:53 PM
+0J1242WHT variation update begin.. 01:29:53 PM
+Variation attributes all set.. 01:29:53 PM
+0J1242WHT variation updated.. 01:29:54 PM
+0J1244WHT variation exists, updating variation.. 01:29:54 PM
+176713 id found.. 01:29:54 PM
+0J1244WHT variation update begin.. 01:29:54 PM
+Variation attributes all set.. 01:29:54 PM
+0J1244WHT variation updated.. 01:29:55 PM
+0J1246WHT variation exists, updating variation.. 01:29:55 PM
+176714 id found.. 01:29:55 PM
+0J1246WHT variation update begin.. 01:29:55 PM
+Variation attributes all set.. 01:29:55 PM
+0J1246WHT variation updated.. 01:29:56 PM
+0J1248WHT variation exists, updating variation.. 01:29:56 PM
+176715 id found.. 01:29:56 PM
+0J1248WHT variation update begin.. 01:29:56 PM
+Variation attributes all set.. 01:29:56 PM
+0J1248WHT variation updated.. 01:29:57 PM
+0J1250WHT variation exists, updating variation.. 01:29:57 PM
+176716 id found.. 01:29:57 PM
+0J1250WHT variation update begin.. 01:29:57 PM
+Variation attributes all set.. 01:29:57 PM
+0J1250WHT variation updated.. 01:29:58 PM
+0J1234BLK variation exists, updating variation.. 01:29:58 PM
+176717 id found.. 01:29:58 PM
+0J1234BLK variation update begin.. 01:29:58 PM
+Variation attributes all set.. 01:29:58 PM
+0J1234BLK variation updated.. 01:29:59 PM
+0J1236BLK variation exists, updating variation.. 01:29:59 PM
+176718 id found.. 01:29:59 PM
+0J1236BLK variation update begin.. 01:29:59 PM
+Variation attributes all set.. 01:29:59 PM
+0J1236BLK variation updated.. 01:30:00 PM
+0J1238BLK variation exists, updating variation.. 01:30:00 PM
+176719 id found.. 01:30:00 PM
+0J1238BLK variation update begin.. 01:30:00 PM
+Variation attributes all set.. 01:30:00 PM
+0J1238BLK variation updated.. 01:30:01 PM
+0J1240BLK variation exists, updating variation.. 01:30:01 PM
+176720 id found.. 01:30:01 PM
+0J1240BLK variation update begin.. 01:30:01 PM
+Variation attributes all set.. 01:30:01 PM
+0J1240BLK variation updated.. 01:30:02 PM
+0J1242BLK variation exists, updating variation.. 01:30:02 PM
+176721 id found.. 01:30:02 PM
+0J1242BLK variation update begin.. 01:30:02 PM
+Variation attributes all set.. 01:30:02 PM
+0J1242BLK variation updated.. 01:30:03 PM
+0J1244BLK variation exists, updating variation.. 01:30:04 PM
+176722 id found.. 01:30:04 PM
+0J1244BLK variation update begin.. 01:30:04 PM
+Variation attributes all set.. 01:30:04 PM
+0J1244BLK variation updated.. 01:30:04 PM
+0J1246BLK variation exists, updating variation.. 01:30:05 PM
+176723 id found.. 01:30:05 PM
+0J1246BLK variation update begin.. 01:30:05 PM
+Variation attributes all set.. 01:30:05 PM
+0J1246BLK variation updated.. 01:30:06 PM
+0J1248BLK variation exists, updating variation.. 01:30:06 PM
+176724 id found.. 01:30:06 PM
+0J1248BLK variation update begin.. 01:30:06 PM
+Variation attributes all set.. 01:30:06 PM
+0J1248BLK variation updated.. 01:30:07 PM
+0J1250BLK variation exists, updating variation.. 01:30:07 PM
+176725 id found.. 01:30:07 PM
+0J1250BLK variation update begin.. 01:30:07 PM
+Variation attributes all set.. 01:30:07 PM
+0J1250BLK variation updated.. 01:30:08 PM
+0J1234NVY variation exists, updating variation.. 01:30:08 PM
+176726 id found.. 01:30:08 PM
+0J1234NVY variation update begin.. 01:30:08 PM
+Variation attributes all set.. 01:30:08 PM
+0J1234NVY variation updated.. 01:30:09 PM
+0J1236NVY variation exists, updating variation.. 01:30:09 PM
+176727 id found.. 01:30:09 PM
+0J1236NVY variation update begin.. 01:30:09 PM
+Variation attributes all set.. 01:30:09 PM
+0J1236NVY variation updated.. 01:30:10 PM
+0J1238NVY variation exists, updating variation.. 01:30:11 PM
+176728 id found.. 01:30:11 PM
+0J1238NVY variation update begin.. 01:30:11 PM
+Variation attributes all set.. 01:30:11 PM
+0J1238NVY variation updated.. 01:30:12 PM
+0J1240NVY variation exists, updating variation.. 01:30:12 PM
+176729 id found.. 01:30:12 PM
+0J1240NVY variation update begin.. 01:30:12 PM
+Variation attributes all set.. 01:30:12 PM
+0J1240NVY variation updated.. 01:30:13 PM
+0J1242NVY variation exists, updating variation.. 01:30:13 PM
+176730 id found.. 01:30:13 PM
+0J1242NVY variation update begin.. 01:30:13 PM
+Variation attributes all set.. 01:30:13 PM
+0J1242NVY variation updated.. 01:30:14 PM
+0J1244NVY variation exists, updating variation.. 01:30:14 PM
+176731 id found.. 01:30:14 PM
+0J1244NVY variation update begin.. 01:30:14 PM
+Variation attributes all set.. 01:30:14 PM
+0J1244NVY variation updated.. 01:30:15 PM
+0J1246NVY variation exists, updating variation.. 01:30:15 PM
+176732 id found.. 01:30:15 PM
+0J1246NVY variation update begin.. 01:30:15 PM
+Variation attributes all set.. 01:30:15 PM
+0J1246NVY variation updated.. 01:30:16 PM
+0J1248NVY variation exists, updating variation.. 01:30:16 PM
+176733 id found.. 01:30:16 PM
+0J1248NVY variation update begin.. 01:30:16 PM
+Variation attributes all set.. 01:30:16 PM
+0J1248NVY variation updated.. 01:30:17 PM
+0J1250NVY variation exists, updating variation.. 01:30:17 PM
+176734 id found.. 01:30:17 PM
+0J1250NVY variation update begin.. 01:30:17 PM
+Variation attributes all set.. 01:30:17 PM
+0J1250NVY variation updated.. 01:30:18 PM
+0J1234GRN variation exists, updating variation.. 01:30:18 PM
+176735 id found.. 01:30:18 PM
+0J1234GRN variation update begin.. 01:30:18 PM
+Variation attributes all set.. 01:30:18 PM
+0J1234GRN variation updated.. 01:30:19 PM
+0J1236GRN variation exists, updating variation.. 01:30:19 PM
+176736 id found.. 01:30:19 PM
+0J1236GRN variation update begin.. 01:30:19 PM
+Variation attributes all set.. 01:30:19 PM
+0J1236GRN variation updated.. 01:30:20 PM
+0J1238GRN variation exists, updating variation.. 01:30:20 PM
+176737 id found.. 01:30:20 PM
+0J1238GRN variation update begin.. 01:30:20 PM
+Variation attributes all set.. 01:30:20 PM
+0J1238GRN variation updated.. 01:30:21 PM
+0J1240GRN variation exists, updating variation.. 01:30:21 PM
+176738 id found.. 01:30:21 PM
+0J1240GRN variation update begin.. 01:30:21 PM
+Variation attributes all set.. 01:30:21 PM
+0J1240GRN variation updated.. 01:30:22 PM
+0J1242GRN variation exists, updating variation.. 01:30:22 PM
+176739 id found.. 01:30:22 PM
+0J1242GRN variation update begin.. 01:30:22 PM
+Variation attributes all set.. 01:30:22 PM
+0J1242GRN variation updated.. 01:30:23 PM
+0J1244GRN variation exists, updating variation.. 01:30:24 PM
+176740 id found.. 01:30:24 PM
+0J1244GRN variation update begin.. 01:30:24 PM
+Variation attributes all set.. 01:30:24 PM
+0J1244GRN variation updated.. 01:30:24 PM
+0J1246GRN variation exists, updating variation.. 01:30:25 PM
+176741 id found.. 01:30:25 PM
+0J1246GRN variation update begin.. 01:30:25 PM
+Variation attributes all set.. 01:30:25 PM
+0J1246GRN variation updated.. 01:30:26 PM
+0J1248GRN variation exists, updating variation.. 01:30:26 PM
+176742 id found.. 01:30:26 PM
+0J1248GRN variation update begin.. 01:30:26 PM
+Variation attributes all set.. 01:30:26 PM
+0J1248GRN variation updated.. 01:30:27 PM
+0J1250GRN variation exists, updating variation.. 01:30:27 PM
+176743 id found.. 01:30:27 PM
+0J1250GRN variation update begin.. 01:30:27 PM
+Variation attributes all set.. 01:30:27 PM
+0J1250GRN variation updated.. 01:30:28 PM
+0J1234YLW variation exists, updating variation.. 01:30:28 PM
+176744 id found.. 01:30:28 PM
+0J1234YLW variation update begin.. 01:30:28 PM
+Variation attributes all set.. 01:30:28 PM
+0J1234YLW variation updated.. 01:30:29 PM
+0J1236YLW variation exists, updating variation.. 01:30:29 PM
+176745 id found.. 01:30:29 PM
+0J1236YLW variation update begin.. 01:30:29 PM
+Variation attributes all set.. 01:30:29 PM
+0J1236YLW variation updated.. 01:30:30 PM
+0J1238YLW variation exists, updating variation.. 01:30:30 PM
+176746 id found.. 01:30:30 PM
+0J1238YLW variation update begin.. 01:30:30 PM
+Variation attributes all set.. 01:30:30 PM
+0J1238YLW variation updated.. 01:30:31 PM
+0J1240YLW variation exists, updating variation.. 01:30:31 PM
+176747 id found.. 01:30:31 PM
+0J1240YLW variation update begin.. 01:30:31 PM
+Variation attributes all set.. 01:30:31 PM
+0J1240YLW variation updated.. 01:30:32 PM
+0J1242YLW variation exists, updating variation.. 01:30:32 PM
+176748 id found.. 01:30:32 PM
+0J1242YLW variation update begin.. 01:30:32 PM
+Variation attributes all set.. 01:30:32 PM
+0J1242YLW variation updated.. 01:30:33 PM
+0J1244YLW variation exists, updating variation.. 01:30:33 PM
+176749 id found.. 01:30:33 PM
+0J1244YLW variation update begin.. 01:30:33 PM
+Variation attributes all set.. 01:30:33 PM
+0J1244YLW variation updated.. 01:30:34 PM
+0J1246YLW variation exists, updating variation.. 01:30:34 PM
+176750 id found.. 01:30:34 PM
+0J1246YLW variation update begin.. 01:30:34 PM
+Variation attributes all set.. 01:30:34 PM
+0J1246YLW variation updated.. 01:30:35 PM
+0J1248YLW variation exists, updating variation.. 01:30:35 PM
+176751 id found.. 01:30:35 PM
+0J1248YLW variation update begin.. 01:30:35 PM
+Variation attributes all set.. 01:30:35 PM
+0J1248YLW variation updated.. 01:30:36 PM
+0J1250YLW variation exists, updating variation.. 01:30:36 PM
+176752 id found.. 01:30:36 PM
+0J1250YLW variation update begin.. 01:30:36 PM
+Variation attributes all set.. 01:30:36 PM
+0J1250YLW variation updated.. 01:30:37 PM
+0J1234PNK variation exists, updating variation.. 01:30:37 PM
+176753 id found.. 01:30:37 PM
+0J1234PNK variation update begin.. 01:30:37 PM
+Variation attributes all set.. 01:30:37 PM
+0J1234PNK variation updated.. 01:30:38 PM
+0J1236PNK variation exists, updating variation.. 01:30:38 PM
+176754 id found.. 01:30:38 PM
+0J1236PNK variation update begin.. 01:30:38 PM
+Variation attributes all set.. 01:30:38 PM
+0J1236PNK variation updated.. 01:30:40 PM
+0J1238PNK variation exists, updating variation.. 01:30:40 PM
+176755 id found.. 01:30:40 PM
+0J1238PNK variation update begin.. 01:30:40 PM
+Variation attributes all set.. 01:30:40 PM
+0J1238PNK variation updated.. 01:30:41 PM
+0J1240PNK variation exists, updating variation.. 01:30:41 PM
+176756 id found.. 01:30:41 PM
+0J1240PNK variation update begin.. 01:30:41 PM
+Variation attributes all set.. 01:30:41 PM
+0J1240PNK variation updated.. 01:30:42 PM
+0J1242PNK variation exists, updating variation.. 01:30:42 PM
+176757 id found.. 01:30:42 PM
+0J1242PNK variation update begin.. 01:30:42 PM
+Variation attributes all set.. 01:30:42 PM
+0J1242PNK variation updated.. 01:30:43 PM
+0J1244PNK variation exists, updating variation.. 01:30:43 PM
+176758 id found.. 01:30:43 PM
+0J1244PNK variation update begin.. 01:30:43 PM
+Variation attributes all set.. 01:30:43 PM
+0J1244PNK variation updated.. 01:30:44 PM
+0J1246PNK variation exists, updating variation.. 01:30:44 PM
+176759 id found.. 01:30:44 PM
+0J1246PNK variation update begin.. 01:30:44 PM
+Variation attributes all set.. 01:30:44 PM
+0J1246PNK variation updated.. 01:30:45 PM
+0J1248PNK variation exists, updating variation.. 01:30:45 PM
+176760 id found.. 01:30:45 PM
+0J1248PNK variation update begin.. 01:30:45 PM
+Variation attributes all set.. 01:30:45 PM
+0J1248PNK variation updated.. 01:30:46 PM
+0J1250PNK variation exists, updating variation.. 01:30:47 PM
+176761 id found.. 01:30:47 PM
+0J1250PNK variation update begin.. 01:30:47 PM
+Variation attributes all set.. 01:30:47 PM
+0J1250PNK variation updated.. 01:30:47 PM
+0J1234MUST variation exists, updating variation.. 01:30:47 PM
+176762 id found.. 01:30:47 PM
+0J1234MUST variation update begin.. 01:30:47 PM
+Variation attributes all set.. 01:30:47 PM
+0J1234MUST variation updated.. 01:30:48 PM
+0J1236MUST variation exists, updating variation.. 01:30:48 PM
+176763 id found.. 01:30:48 PM
+0J1236MUST variation update begin.. 01:30:48 PM
+Variation attributes all set.. 01:30:48 PM
+0J1236MUST variation updated.. 01:30:49 PM
+0J1238MUST variation exists, updating variation.. 01:30:49 PM
+176764 id found.. 01:30:49 PM
+0J1238MUST variation update begin.. 01:30:49 PM
+Variation attributes all set.. 01:30:49 PM
+0J1238MUST variation updated.. 01:30:50 PM
+0J1240MUST variation exists, updating variation.. 01:30:51 PM
+176765 id found.. 01:30:51 PM
+0J1240MUST variation update begin.. 01:30:51 PM
+Variation attributes all set.. 01:30:51 PM
+0J1240MUST variation updated.. 01:30:51 PM
+0J1242MUST variation exists, updating variation.. 01:30:52 PM
+176766 id found.. 01:30:52 PM
+0J1242MUST variation update begin.. 01:30:52 PM
+Variation attributes all set.. 01:30:52 PM
+0J1242MUST variation updated.. 01:30:52 PM
+0J1244MUST variation exists, updating variation.. 01:30:52 PM
+176767 id found.. 01:30:52 PM
+0J1244MUST variation update begin.. 01:30:52 PM
+Variation attributes all set.. 01:30:52 PM
+0J1244MUST variation updated.. 01:30:53 PM
+0J1246MUST variation exists, updating variation.. 01:30:53 PM
+176768 id found.. 01:30:53 PM
+0J1246MUST variation update begin.. 01:30:53 PM
+Variation attributes all set.. 01:30:53 PM
+0J1246MUST variation updated.. 01:30:55 PM
+0J1248MUST variation exists, updating variation.. 01:30:55 PM
+176769 id found.. 01:30:55 PM
+0J1248MUST variation update begin.. 01:30:55 PM
+Variation attributes all set.. 01:30:55 PM
+0J1248MUST variation updated.. 01:30:56 PM
+0J1250MUST variation exists, updating variation.. 01:30:56 PM
+176770 id found.. 01:30:56 PM
+0J1250MUST variation update begin.. 01:30:56 PM
+Variation attributes all set.. 01:30:56 PM
+0J1250MUST variation updated.. 01:30:57 PM
+0J1234B/BL variation exists, updating variation.. 01:30:57 PM
+176771 id found.. 01:30:57 PM
+0J1234B/BL variation update begin.. 01:30:57 PM
+Variation attributes all set.. 01:30:57 PM
+0J1234B/BL variation updated.. 01:30:58 PM
+0J1236B/BL variation exists, updating variation.. 01:30:58 PM
+176772 id found.. 01:30:58 PM
+0J1236B/BL variation update begin.. 01:30:58 PM
+Variation attributes all set.. 01:30:58 PM
+0J1236B/BL variation updated.. 01:30:59 PM
+0J1238B/BL variation exists, updating variation.. 01:30:59 PM
+176773 id found.. 01:30:59 PM
+0J1238B/BL variation update begin.. 01:30:59 PM
+Variation attributes all set.. 01:30:59 PM
+0J1238B/BL variation updated.. 01:31:00 PM
+0J1240B/BL variation exists, updating variation.. 01:31:00 PM
+176774 id found.. 01:31:00 PM
+0J1240B/BL variation update begin.. 01:31:00 PM
+Variation attributes all set.. 01:31:00 PM
+0J1240B/BL variation updated.. 01:31:01 PM
+0J1242B/BL variation exists, updating variation.. 01:31:01 PM
+176775 id found.. 01:31:01 PM
+0J1242B/BL variation update begin.. 01:31:01 PM
+Variation attributes all set.. 01:31:01 PM
+0J1242B/BL variation updated.. 01:31:02 PM
+0J1244B/BL variation exists, updating variation.. 01:31:02 PM
+176776 id found.. 01:31:02 PM
+0J1244B/BL variation update begin.. 01:31:02 PM
+Variation attributes all set.. 01:31:02 PM
+0J1244B/BL variation updated.. 01:31:03 PM
+0J1246B/BL variation exists, updating variation.. 01:31:03 PM
+176777 id found.. 01:31:03 PM
+0J1246B/BL variation update begin.. 01:31:03 PM
+Variation attributes all set.. 01:31:03 PM
+0J1246B/BL variation updated.. 01:31:04 PM
+0J1248B/BL variation exists, updating variation.. 01:31:04 PM
+176778 id found.. 01:31:04 PM
+0J1248B/BL variation update begin.. 01:31:04 PM
+Variation attributes all set.. 01:31:04 PM
+0J1248B/BL variation updated.. 01:31:05 PM
+0J1250B/BL variation exists, updating variation.. 01:31:05 PM
+176779 id found.. 01:31:05 PM
+0J1250B/BL variation update begin.. 01:31:05 PM
+Variation attributes all set.. 01:31:05 PM
+0J1250B/BL variation updated.. 01:31:06 PM
+0J1234RED variation exists, updating variation.. 01:31:06 PM
+176780 id found.. 01:31:06 PM
+0J1234RED variation update begin.. 01:31:06 PM
+Variation attributes all set.. 01:31:06 PM
+0J1234RED variation updated.. 01:31:07 PM
+0J1236RED variation exists, updating variation.. 01:31:07 PM
+176781 id found.. 01:31:07 PM
+0J1236RED variation update begin.. 01:31:07 PM
+Variation attributes all set.. 01:31:07 PM
+0J1236RED variation updated.. 01:31:08 PM
+0J1238RED variation exists, updating variation.. 01:31:08 PM
+176782 id found.. 01:31:08 PM
+0J1238RED variation update begin.. 01:31:08 PM
+Variation attributes all set.. 01:31:08 PM
+0J1238RED variation updated.. 01:31:09 PM
+08751 is variable, updating parent product with ID: 01:31:12 PM
+Updating variable product parent.. 01:31:12 PM
+Variables all set, posting to endpoint.. 01:31:13 PM
